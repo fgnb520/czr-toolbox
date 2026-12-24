@@ -1,12 +1,14 @@
 {
-  "versionCode": 106,
-  "versionName": "12.14",
-  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v12.14/czr-toolbox-v12.14.apk",
+  "versionCode": 1,
+  "versionName": "1.00",
+  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.00/czr-toolbox-v1.00.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v12.14/czr-toolbox-v12.14.apk",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v12.14/czr-toolbox-v12.14.apk"
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.00/czr-toolbox-v1.00.apk",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.00/czr-toolbox-v1.00.apk"
   ],
   "size": 166268238,
-  "sha256": "5091871274620d58ad4248b202a410f0196ffccdb0be495fca195fe291895126",
-  "notes": "v12.14：接入云更新（update.json 走 jsDelivr，下载多源回退）\n- v12.8 伞展开/收拢网格切换\n- v12.9 长枪 Attack_4 + 蓄力舞花枪 5/6\n- v12.10 琵琶 Skill_1c 释放 + pipa_Play_1\n- v12.11 桃木剑蓄力\n- v12.12 伞皮肤动作按 skin 切换\n- v12.13 格挡/音波专属音效"
+  "sha256": "54d0173b61583c7421e213c897bf52e36f2f87a844e75a8de4df2e2e965c8002",
+  "force": false,
+  "minVersionCode": 0,
+  "notes": "v1.00 首次发布（包含 v12.8–v12.13 全部内容）\n- 云更新：update.json 走 jsDelivr，下载多源回退\n- 云公告：notice.json 可远程改公告/推荐关注抖音\n- 强制更新/软更新（update.json 的 force / minVersionCode）\n- v12.8 伞展开/收拢网格切换 · v12.9 长枪 Attack_4+舞花枪 5/6 · v12.10 琵琶 Skill_1c+Play_1\n- v12.11 桃木剑蓄力 · v12.12 伞皮肤动作 · v12.13 格挡/音波专属音效"
 }
