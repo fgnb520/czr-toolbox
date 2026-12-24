@@ -1,0 +1,12 @@
+{
+  "versionCode": 106,
+  "versionName": "12.14",
+  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v12.14/czr-toolbox-v12.14.apk",
+  "urls": [
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v12.14/czr-toolbox-v12.14.apk",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v12.14/czr-toolbox-v12.14.apk"
+  ],
+  "size": 166268238,
+  "sha256": "5091871274620d58ad4248b202a410f0196ffccdb0be495fca195fe291895126",
+  "notes": "v12.14：接入云更新（update.json 走 jsDelivr，下载多源回退）\n- v12.8 伞展开/收拢网格切换\n- v12.9 长枪 Attack_4 + 蓄力舞花枪 5/6\n- v12.10 琵琶 Skill_1c 释放 + pipa_Play_1\n- v12.11 桃木剑蓄力\n- v12.12 伞皮肤动作按 skin 切换\n- v12.13 格挡/音波专属音效"
+}
