@@ -1,5 +1,5 @@
 {
-  "versionCode": 3,
+  "versionCode": 200,
   "versionName": "1.02",
   "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.02/czr-toolbox-v1.02.apk",
   "urls": [
@@ -7,7 +7,7 @@
     "https://github.com/fgnb520/czr-toolbox/releases/download/v1.02/czr-toolbox-v1.02.apk"
   ],
   "size": 166272334,
-  "sha256": "e4bdc694d5f8a3f4cedc63685106974c254794553e02db81f64b9b8f80f7577c",
+  "sha256": "851a4214bda5e3774b37fad6f046eec9829b49aa652aecb14cf95c68280dd9a9",
   "force": false,
   "minVersionCode": 0,
   "notes": "v1.02：界面与流程升级\n- 新增第 1 页「检查权限 · 初始化」（存储 / Shizuku 服务 / Shizuku 授权），就绪后自动进入工具箱\n- 工具箱首页 2.0：顶部横幅 + 公告卡 + 功能分类卡片（回放复盘已开放，其他分类未开放占位，点击进入）\n- 修复新版检查更新提示（旧版提示「还没有配置更新地址」的请更新到本版）"
