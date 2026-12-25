@@ -1,11 +1,12 @@
 {
   "show": true,
-  "id": "2026-12-24-first-release",
-  "badge": "公告",
-  "title": "抖音超自然浮光",
-  "text": "本应用由 抖音超自然浮光 加工制造 · 推荐关注抖音获取最新版本与使用教程",
-  "link": "https://v.douyin.com/gJhQjyCobws/",
-  "linkText": "去抖音关注",
+  "id": "2025-12-25-v1304-preview",
+  "badge": "更新预告",
+  "title": "更新预告 · 请重新更新到 v1.1304",
+  "text": "【更新提醒】请点「立即更新」升级到 v1.1304（支持免安装热更新 · 后台语义 API · 6 线程高速下载 · 通知栏后台进度）。【预告】下一版：MCP 同机联动、面板原生大优化 + 全屏化、高级按钮组件、插件市场开放投稿。",
+  "link": "https://github.com/fgnb520/czr-toolbox/releases/latest",
+  "linkText": "立即更新",
+  "action": "update",
   "popup": true,
   "home": true
 }
