@@ -1,17 +1,17 @@
 {
-  "versionCode": 11304,
-  "versionName": "1.1304",
-  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
+  "versionCode": 11308,
+  "versionName": "1.1308",
+  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/czr-toolbox-v1.1308.apk",
   "urls": [
-    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
-    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
-    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk"
+    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/czr-toolbox-v1.1308.apk",
+    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/czr-toolbox-v1.1308.apk",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/czr-toolbox-v1.1308.apk",
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/czr-toolbox-v1.1308.apk",
+    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/czr-toolbox-v1.1308.apk"
   ],
-  "size": 167919975,
-  "sha256": "d42461d001f168bf31a3f7d293af64587a1d52b90d4bdd92984fb87c9141ee51",
+  "size": 170271080,
+  "sha256": "c3dd2c4e2543ef3d797b61fcfea9bc51d61ddc3e627034c01a221736de5f5920",
   "force": false,
   "minVersionCode": 0,
-  "notes": "v1.1304 · 更新预告 & 公告联动\n· 云公告支持 action=update：点「立即更新」直接打开内置更新弹窗（会绕过“跳过此版本”的自动跳过）\n· 包含 v1.1303 全部：热更新免安装、后台语义 API、6 线程高速下载、通知栏后台进度"
+  "notes": "# v1.1308 · 圣诞大版本\n# 酒馆微信化\n- 微信式聊天列表（头像 / 最后消息 / 未读点），点开进聊天\n- 聊天页顶部显示角色头像 + 角色名\n- 输入栏右侧 ＋ 面板：3D / 衣柜 / 许愿 / OC / 商城 / 仓库 / 世界 / 设置\n- 朋友圈：角色动态 + 自己发动态；「我」页改头像 / 名字 / 人设\n# 圣诞树 & 平安果\n- 全新粒子圣诞树许愿台（雪花 / 星星 / 抽奖动画）\n- 平安果只能摸金掉落，3 普通→银→金，等级越高越容易出高价值回收物\n# 商城 & 兑换码\n- 酒馆商城对标游戏 54 件道具（价格 / 图标 / 类型）\n- 兑换码支持 铲铲币 + 道具 组合与自选礼包（1r = 1,000,000 铲铲币）\n# 赞赏榜\n- 美化赞赏码海报一键保存\n- 客户端提交申请（ID + 付款截图）→ 浮光管理台审核通过后上榜\n# 其他\n- 3D 梦居小房间 + 骨骼待机动画\n- 互动冷却 / 酒馆插件 / 酒馆备份恢复 / 输入法自动上移\n- 全项目 TypeScript 化 + 模块拆分 + 单测/冒烟\n! 覆盖安装即可，数据不丢"
 }
