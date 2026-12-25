@@ -1,17 +1,17 @@
 {
-  "versionCode": 11303,
-  "versionName": "1.1303",
-  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
+  "versionCode": 11304,
+  "versionName": "1.1304",
+  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
   "urls": [
-    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
-    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
-    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk"
+    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
+    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk",
+    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/czr-toolbox-v1.1304.apk"
   ],
   "size": 167919975,
-  "sha256": "3c0fb94dbae57a2b851145106dba3f68c64825aeedd29817469bb8d425adf566",
+  "sha256": "d42461d001f168bf31a3f7d293af64587a1d52b90d4bdd92984fb87c9141ee51",
   "force": false,
   "minVersionCode": 0,
-  "notes": "v1.1303 · 后台语义 API：CZR_AI.data()/players()/alerts()/damages()/shots()/events()/set()；插件 testPlugin/installPlugin/removePlugin/runPlugin —— AI 可直接读全部数据、现场造插件并安装。"
+  "notes": "v1.1304 · 更新预告 & 公告联动\n· 云公告支持 action=update：点「立即更新」直接打开内置更新弹窗（会绕过“跳过此版本”的自动跳过）\n· 包含 v1.1303 全部：热更新免安装、后台语义 API、6 线程高速下载、通知栏后台进度"
 }
