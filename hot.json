@@ -1,12 +1,12 @@
 {
-  "id": "202512251500",
-  "name": "1.1303 热更包（后台语义 API）",
+  "id": "202512251600",
+  "name": "1.1304 热更包（公告联动更新）",
   "urls": [
-    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/hot-202512251500.zip",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/hot-202512251500.zip",
-    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/hot-202512251500.zip",
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/hot-202512251500.zip"
+    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip",
+    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip",
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip"
   ],
-  "sha256": "1e47324e3cf9c36a4db2b9a2ed0188bdcf4b06edb841ca832836a4efbc24cae0",
-  "size": 358208
+  "sha256": "dab2c79e788bda35e863c8473cde5b2332421f217579123314cfb98e114992ec",
+  "size": 358280
 }
