@@ -1,12 +1,12 @@
 {
-  "id": "202512251600",
-  "name": "1.1304 热更包（公告联动更新）",
+  "id": "202612251845",
+  "name": "1.1308 界面与逻辑热更（酒馆微信外壳/圣诞树/新资料库）",
   "urls": [
-    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip",
-    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip",
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1304/hot-202512251600.zip"
+    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/hot-202612251845.zip",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/hot-202612251845.zip",
+    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/hot-202612251845.zip",
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1308/hot-202612251845.zip"
   ],
-  "sha256": "dab2c79e788bda35e863c8473cde5b2332421f217579123314cfb98e114992ec",
-  "size": 358280
+  "sha256": "b66247f76e0dcc7c405c9e791e13c550ac9a26c214f9b06edcbc2776117469d2",
+  "size": 3144144
 }
