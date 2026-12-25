@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "插件索引：每条必须有 desc（用途），verified=true 表示已通过审核。投稿见 plugins/README.md",
+  "plugins": []
+}
