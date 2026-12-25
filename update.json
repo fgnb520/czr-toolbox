@@ -1,17 +1,17 @@
 {
-  "versionCode": 11301,
-  "versionName": "1.1301",
-  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
+  "versionCode": 11302,
+  "versionName": "1.1302",
+  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
   "urls": [
-    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
-    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
-    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk"
+    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
+    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
+    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk"
   ],
-  "size": 167911783,
-  "sha256": "a0ccd23895ed067fd76193378f739e04b2002941f3ff481cc99053b961ed1a90",
+  "size": 167919975,
+  "sha256": "6f66481a73bf7aed029906930b55a29974dcc9b462e115306ec74e311eadaf0b",
   "force": false,
   "minVersionCode": 0,
-  "notes": "v1.1301 修复与加速\n· 更新下载：6 线程分片并行下载（速度大幅提升）+ 更多可用镜像源\n· 下载改为前台服务：可切后台/锁屏继续下，通知栏显示进度\n· 下载完成用新的安装通道打开系统安装器（修复之前打不开）\n· 已下载过完整包 → 再点更新直接安装，不再重复下载\n· 点「立即更新」后自动隐藏「跳过此版本」，防误触\n· 修复：点过「跳过此版本」后手动检查更新打不开弹窗（现在手动检查照常弹出）"
+  "notes": "v1.1302 · 热更新 + 插件市场 + AI 联动\n· 热更新（免安装）：启动自动检查 hot.json → 下载代码包（SHA-256 校验，失败回退内置）；设置→热更新/还原内置\n· 插件市场：设置→插件市场，安装/启用/停用/卸载社区插件（经审核上架）\n· AI 联动：CZR_AI.buttons() 列出全部按钮、CZR_AI.click(id) 模拟点击\n· 文档：docs/插件开发.md、plugins/README.md、plugins/index.json\n· 继承 1.1301：6 线程分片下载、后台通知进度、安装修复、已下载复用、跳过逻辑修复"
 }
