@@ -1,17 +1,17 @@
 {
-  "versionCode": 11302,
-  "versionName": "1.1302",
-  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
+  "versionCode": 11303,
+  "versionName": "1.1303",
+  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
   "urls": [
-    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
-    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk",
-    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1302/czr-toolbox-v1.1302.apk"
+    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
+    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk",
+    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1303/czr-toolbox-v1.1303.apk"
   ],
   "size": 167919975,
-  "sha256": "6f66481a73bf7aed029906930b55a29974dcc9b462e115306ec74e311eadaf0b",
+  "sha256": "3c0fb94dbae57a2b851145106dba3f68c64825aeedd29817469bb8d425adf566",
   "force": false,
   "minVersionCode": 0,
-  "notes": "v1.1302 · 热更新 + 插件市场 + AI 联动\n· 热更新（免安装）：启动自动检查 hot.json → 下载代码包（SHA-256 校验，失败回退内置）；设置→热更新/还原内置\n· 插件市场：设置→插件市场，安装/启用/停用/卸载社区插件（经审核上架）\n· AI 联动：CZR_AI.buttons() 列出全部按钮、CZR_AI.click(id) 模拟点击\n· 文档：docs/插件开发.md、plugins/README.md、plugins/index.json\n· 继承 1.1301：6 线程分片下载、后台通知进度、安装修复、已下载复用、跳过逻辑修复"
+  "notes": "v1.1303 · 后台语义 API：CZR_AI.data()/players()/alerts()/damages()/shots()/events()/set()；插件 testPlugin/installPlugin/removePlugin/runPlugin —— AI 可直接读全部数据、现场造插件并安装。"
 }
