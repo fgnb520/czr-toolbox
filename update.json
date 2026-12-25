@@ -1,14 +1,17 @@
 {
-  "versionCode": 11300,
-  "versionName": "1.13",
-  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.13/czr-toolbox-v1.13.apk",
+  "versionCode": 11301,
+  "versionName": "1.1301",
+  "url": "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
   "urls": [
-    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.13/czr-toolbox-v1.13.apk",
-    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.13/czr-toolbox-v1.13.apk"
+    "https://cdn.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
+    "https://hk.gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
+    "https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
+    "https://gh-proxy.com/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk",
+    "https://ghproxy.net/https://github.com/fgnb520/czr-toolbox/releases/download/v1.1301/czr-toolbox-v1.1301.apk"
   ],
-  "size": 167907687,
-  "sha256": "ab4e1531f246a7d8c6920abb9e5941842c2f84461eb8fbc6c28a746aa2c6028c",
+  "size": 167911783,
+  "sha256": "a0ccd23895ed067fd76193378f739e04b2002941f3ff481cc99053b961ed1a90",
   "force": false,
   "minVersionCode": 0,
-  "notes": "v1.13 大更新（相对 v1.02 改动很大，建议更新；不强制，可自行跳过）\n【新功能】\n· 资料库：角色 3D 建模查看（皮肤/动作播放/双击全屏/下载建模 .json）\n· 数据统计：账号·角色·时间·击杀筛选，击杀/KD/时长汇总，更多分析→回放分析面板\n· 3D 回放：游戏时钟（08:00→24:00，准备阶段停 08:00）、瞄准射线（全体/无限长/可调色）、准星牵引（可开关·可选显示项·颜色自调）、名字下信息开关（俯仰角/手持/物品栏）、加载遮罩过渡\n· AI 鉴挂：腰包异常换装(绝对是挂)、视角解限(绝对是挂)、静默自瞄、射速异常、近战距离异常；分析面板一键导出 AI 鉴挂 JSON\n· AI 操控接口 window.CZR_AI（工具箱/回放/资料库）+ 设置里「AI 接口·科普」\n· 液态玻璃主题（4 种风格可切换，可关闭）、按键排布/可收起侧边栏\n· 权限检查：没有 Shizuku 可一键直接下载（仓库页备用）\n【优化与修复】\n· 修复返回串页、时长单位、图鉴皮肤缺件/灰块、横竖屏、返回键误退等\n· 伤害/回血飘字优化（开局 +100 不提示，小回血变小）\n· 下载支持断点续传；安装未知来源引导\n（可在更新弹窗或设置里选择跳过此版本）"
+  "notes": "v1.1301 修复与加速\n· 更新下载：6 线程分片并行下载（速度大幅提升）+ 更多可用镜像源\n· 下载改为前台服务：可切后台/锁屏继续下，通知栏显示进度\n· 下载完成用新的安装通道打开系统安装器（修复之前打不开）\n· 已下载过完整包 → 再点更新直接安装，不再重复下载\n· 点「立即更新」后自动隐藏「跳过此版本」，防误触\n· 修复：点过「跳过此版本」后手动检查更新打不开弹窗（现在手动检查照常弹出）"
 }
