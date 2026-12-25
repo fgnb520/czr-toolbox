@@ -60,3 +60,29 @@
 - `CZR_AI.buttons()` / `CZR_AI.click(id)`：列出/点击页面上的所有按钮（AI 联动）
 - `CZR_AI.checkHot()` / `CZR_AI.openPlugins()`：热更新检查、打开插件市场
 - 插件开发与投稿：见 docs/插件开发.md、plugins/README.md
+
+## 后台语义 API（v1.1303+，AI 直接调用，不需要点按钮）
+### 工具箱页 window.CZR_AI（list）
+- `data()` → `{view, ready, prefs, records[], statsCount, stats, plugins[], theme, hotId}`（全量数据快照）
+- `setView(v)` / `openReplay(path,{analysis})` / `checkHot(manual)` / `openPlugins()`
+- `plugins()` → 已装插件列表
+- `testPlugin(code)` → 沙箱试跑插件代码，返回 `{ok,error}`
+- `installPlugin({id, code})` / `removePlugin(id)` / `setPluginEnabled(id,on)` / `runPlugin(id)` → AI 可现场造插件并装上
+- `buttons()` / `click(id)` 仍保留（真实点击），但优先用上面的语义接口
+
+### 3D 回放页 window.CZR_AI（index）
+- `data()` → `{ready, state, duration, players[], alerts, shots, damages, events, report}`
+- `players()` / `alerts()` / `damages(n)` / `shots(n)` / `events(n)` / `cheatReport()`
+- `seek(ms)` / `play()` / `pause()` / `setSpeed(x)` / `setMode(m)` / `select(e)` / `nextFight()` / `prevFight()` / `gotoFight(i)` / `openAnalysis()`
+- `set(key, value)` → 直接改显示设置（CZR_STYLE，如 aimBeam/namePitch/nameInv/aimGuide...）
+
+### AI 造插件示例
+```js
+const code = `
+API.addButton("一键鉴挂", () => {
+  const r = API.AI.cheatReport ? API.AI.cheatReport() : null;
+  API.toast(r ? ("可疑 " + (r.flags||[]).length + " 条") : "请先在回放页");
+});`;
+const t = CZR_AI.testPlugin(code);       // 先试跑
+if (t.ok) CZR_AI.installPlugin({ id: "my-aim-check", code });  // 装上即启用
+```
