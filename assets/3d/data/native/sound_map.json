@@ -1,0 +1,210 @@
+{
+  "keys": [
+    "shot_shotgun",
+    "shot_nagan",
+    "reload_shotgun",
+    "reload_nagan",
+    "step_run",
+    "step_walk",
+    "impact",
+    "spear",
+    "umbrella",
+    "pipa",
+    "whip",
+    "umbrella_defense",
+    "spear_defense",
+    "pipa_wave",
+    "pipa_charge",
+    "jetpack_start",
+    "jetpack_loop",
+    "woodsword",
+    "umbrella_open",
+    "umbrella_close",
+    "spear_charge",
+    "woodsword_charge"
+  ],
+  "events": {
+    "gun.fire.10205": {
+      "key": "shot_nagan",
+      "volume": 0.85,
+      "spatial": true,
+      "note": "转轮手枪（10205）开火；主角 0.85 / 其他玩家 0.55（audio.ts）"
+    },
+    "gun.reload.10205": {
+      "key": "reload_nagan",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "转轮手枪（10205）换弹（audio.ts：reload + gunKind）"
+    },
+    "melee.swing.woodsword": {
+      "key": "woodsword",
+      "volume": 0.7,
+      "spatial": true,
+      "note": "桃木剑（10214）近战挥击（audio-util.meleeSoundKey）"
+    },
+    "melee.hit.woodsword": {
+      "key": "impact",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "桃木剑（10214）近战命中；主角 0.6 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "melee.swing.whip": {
+      "key": "whip",
+      "volume": 0.7,
+      "spatial": true,
+      "note": "长鞭（10215）近战挥击（audio-util.meleeSoundKey）"
+    },
+    "melee.hit.whip": {
+      "key": "impact",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "长鞭（10215）近战命中；主角 0.6 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "melee.swing.spear": {
+      "key": "spear",
+      "volume": 0.7,
+      "spatial": true,
+      "note": "长枪（10217）近战挥击（audio-util.meleeSoundKey）"
+    },
+    "melee.hit.spear": {
+      "key": "impact",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "长枪（10217）近战命中；主角 0.6 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "block.spear_defense": {
+      "key": "spear_defense",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "长枪（10217）格挡成功（hpLoss===0，audio-util.blockSoundKey）"
+    },
+    "melee.swing.umbrella": {
+      "key": "umbrella",
+      "volume": 0.7,
+      "spatial": true,
+      "note": "伞（10248）近战挥击（audio-util.meleeSoundKey）"
+    },
+    "melee.hit.umbrella": {
+      "key": "impact",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "伞（10248）近战命中；主角 0.6 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "block.umbrella_defense": {
+      "key": "umbrella_defense",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "伞（10248）格挡成功（hpLoss===0，audio-util.blockSoundKey）"
+    },
+    "melee.swing.pipa": {
+      "key": "pipa",
+      "volume": 0.7,
+      "spatial": true,
+      "note": "琵琶（10281）近战挥击（audio-util.meleeSoundKey）"
+    },
+    "melee.hit.pipa": {
+      "key": "pipa_wave",
+      "volume": 0.65,
+      "spatial": true,
+      "note": "琵琶（10281）近战命中；主角 0.65 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "gun.fire.10282": {
+      "key": "shot_nagan",
+      "volume": 0.85,
+      "spatial": true,
+      "note": "手枪(10282)（10282）开火；主角 0.85 / 其他玩家 0.55（audio.ts）"
+    },
+    "gun.reload.10282": {
+      "key": "reload_nagan",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "手枪(10282)（10282）换弹（audio.ts：reload + gunKind）"
+    },
+    "hit.10283": {
+      "key": "pipa_wave",
+      "volume": 0.65,
+      "spatial": true,
+      "note": "琵琶音波（10283）命中音波；主角 0.65 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "gun.fire.400005": {
+      "key": "shot_shotgun",
+      "volume": 0.85,
+      "spatial": true,
+      "note": "短管猎枪（400005）开火；主角 0.85 / 其他玩家 0.55（audio.ts）"
+    },
+    "gun.reload.400005": {
+      "key": "reload_shotgun",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "短管猎枪（400005）换弹（audio.ts：reload + gunKind）"
+    },
+    "hit.impact": {
+      "key": "impact",
+      "volume": 0.6,
+      "spatial": true,
+      "note": "普通命中；主角 0.6 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "hit.pipa_wave": {
+      "key": "pipa_wave",
+      "volume": 0.65,
+      "spatial": true,
+      "note": "琵琶 10281 / 音波 10283 命中；主角 0.65 / 其他玩家 0.4（audio-util.impactSound）"
+    },
+    "footstep.walk": {
+      "key": "step_walk",
+      "volume": 0.28,
+      "note": "走路脚步：速度 0.8 < v ≤ 6，间隔 460ms（audio-util.stepCue）"
+    },
+    "footstep.run": {
+      "key": "step_run",
+      "volume": 0.35,
+      "note": "跑步脚步：速度 > 6，间隔 280ms（audio-util.stepCue）"
+    },
+    "item.use.jetpack": {
+      "key": "jetpack_start",
+      "volume": 0.75,
+      "spatial": true,
+      "note": "喷气背包 10188 启动；主角 0.75 / 其他 0.45（audio.ts jetSet）"
+    },
+    "item.use.jetpack_loop": {
+      "key": "jetpack_loop",
+      "volume": 0.55,
+      "loop": true,
+      "spatial": true,
+      "note": "喷气背包 10188 飞行循环；主角 0.55 / 其他 0.32，倍速跟随回放速度（audio.ts jetSet）"
+    },
+    "item.use.umbrella_open": {
+      "key": "umbrella_open",
+      "volume": 0.55,
+      "spatial": true,
+      "note": "伞 10248 展开（Floating 284 on，300ms 内，audio.ts）"
+    },
+    "item.use.umbrella_close": {
+      "key": "umbrella_close",
+      "volume": 0.55,
+      "spatial": true,
+      "note": "伞 10248 收拢（Floating 284 off，300ms 内，audio.ts）"
+    },
+    "item.use.pipa_charge": {
+      "key": "pipa_charge",
+      "volume": 0.55,
+      "spatial": true,
+      "note": "琵琶 10281 蓄力起手（PipaCharge 382 on，180ms 内，audio.ts）"
+    },
+    "item.use.spear_charge": {
+      "key": "spear_charge",
+      "volume": 0.55,
+      "spatial": true,
+      "note": "长枪 10217 重击蓄力（attack v1==2，220ms 内，audio.ts）"
+    },
+    "item.use.woodsword_charge": {
+      "key": "woodsword_charge",
+      "volume": 0.55,
+      "spatial": true,
+      "note": "桃木剑 10214 重击蓄力（attack v1==2，220ms 内，audio.ts）"
+    },
+    "bgm": null
+  },
+  "generated": "2026-12-25",
+  "note": "sounds.js（window.CZR_SOUNDS）共 22 个 key，都是武器 / 技能 / 脚步 / 喷气背包音效，没有 BGM / 环境音 key，所以 events.bgm 为 null（回放暂无 BGM）。规则来自 web/src/audio-util.ts、web/src/audio.ts；weapon_cd.js 核对武器 cd：10205,10265,10281,10282,10296,400001,400002,400005,400009,400018,700022,700023,700024,700025,700026,700415,700425"
+}

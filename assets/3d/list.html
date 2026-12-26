@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>浮光超自然工具箱</title>
+    <link rel="stylesheet" href="ui/list.css">
+    <link rel="stylesheet" id="czrUiTheme" href="ui/github-glass.css">
+  </head>
+  <body>
+    <div id="splash" aria-hidden="true">
+      <div class="sp-orb o1"></div><div class="sp-orb o2"></div>
+      <div class="sp-wrap"><div class="sp-ring"></div><div class="sp-ring r2"></div><img class="sp-img" src="img/app_logo.png" alt="" /></div>
+      <div class="sp-logo">浮光超自然工具箱</div>
+      <div class="sp-sub">抖音浮光制作</div>
+      <div class="sp-bar"><i></i></div>
+      <div class="sp-ver" id="spVer"></div>
+    </div>
+    <header>
+      <button id="homeBack" hidden title="返回工具箱">‹ 工具箱</button>
+      <h1>超自然工具箱</h1>
+      <button id="refresh" title="刷新">刷新</button>
+      <button id="settingsBtn" title="设置">⚙</button>
+    </header>
+    <main id="app"></main>
+    <div id="sheetWrap" class="sheet-wrap" hidden></div>
+    <div id="noticeWrap" class="notice-wrap" hidden>
+      <div class="notice-card">
+        <div class="notice-badge" id="ntBadge">公告</div>
+        <div class="notice-name" id="ntTitle">抖音超自然浮光</div>
+        <div class="notice-line" id="ntText">本应用由 抖音超自然浮光 加工制造 · 推荐关注抖音</div>
+        <button class="btn wide" id="ntFollow">去抖音关注</button>
+        <button class="btn ghost wide" id="ntClose">知道了</button>
+      </div>
+    </div>
+    <div id="sponsorWrap" class="notice-wrap sp-wrap" hidden>
+      <div class="notice-card sp-card">
+        <div class="notice-badge" id="spBadge">赞赏榜</div>
+        <div class="notice-name" id="spTitle">感谢每一份支持</div>
+        <div class="sp-count" id="spCount"></div>
+        <div class="sp-list" id="spList"></div>
+        <div class="notice-line sp-note" id="spNote"></div>
+        <div class="sp-disc" id="spDisc"></div>
+        <button class="btn wide" id="spClose" type="button" disabled>请稍候（3s）</button>
+        <button class="btn ghost wide" id="spRedeemBtn" type="button">💎 兑换码 / 虚拟充值</button>
+        <div id="spRedeemWrap" class="sp-edit" hidden>
+          <div class="sp-rate" id="spRate"></div>
+          <div class="sp-code-row">
+            <input id="spCodeInput" placeholder="输入兑换码 / 密码" autocomplete="off" autocapitalize="off" spellcheck="false" />
+            <button class="btn" id="spCodeGo" type="button">兑换</button>
+          </div>
+          <div class="sp-code-tip" id="spCodeTip">兑换码由作者发放，输入后自动到账；铲铲币可在「对话💬 · 独家酒馆」里使用。</div>
+        </div>
+        <button class="btn ghost wide" id="spQrBtn" type="button">💝 赞赏码 · 一键保存</button>
+        <div id="spQrWrap" class="sp-edit" hidden>
+          <img id="spQrImg" alt="赞赏码" style="width:100%;border-radius:12px;display:block" />
+          <div class="sp-code-tip">保存 → 打开微信「扫一扫」右上角相册选这张图 → 付款 → <b>截图 + 备注你的 ID / 昵称</b> → 回来提交申请，作者审核通过后上榜</div>
+          <div class="sp-code-row">
+            <button class="btn" id="spQrSave" type="button">⬇ 一键保存到相册</button>
+            <button class="btn ghost" id="spQrWechat" type="button">打开微信</button>
+          </div>
+        </div>
+        <button class="btn ghost wide" id="spApplyBtn" type="button">📝 我要上榜 · 提交申请</button>
+        <div id="spApplyWrap" class="sp-edit" hidden>
+          <input id="spApplyId" placeholder="你的 ID / 昵称（会显示在榜上）" autocomplete="off" />
+          <input id="spApplyAmt" type="number" step="0.01" placeholder="赞助金额（元，可选）" />
+          <label style="font-size:11px;color:#8b949e;text-align:left">付款截图（用于审核）
+            <input id="spApplyFile" type="file" accept="image/*" style="display:block;margin-top:4px;font-size:11px" />
+          </label>
+          <img id="spApplyPrev" alt="" style="display:none;max-width:100%;max-height:150px;border-radius:8px;align-self:center" />
+          <div class="sp-code-tip" id="spApplyTip">提交后由作者在管理台审核，通过后名字就会出现在赞赏榜上</div>
+          <button class="btn" id="spApplyGo" type="button">提交申请</button>
+        </div>
+      </div>
+    </div>
+    <div id="updateWrap" class="notice-wrap upd-wrap" hidden>
+      <div class="notice-card upd-card">
+        <div class="upd-head">
+          <div class="upd-ico">⬆</div>
+          <div class="upd-hm">
+            <div class="upd-badge" id="updBadge">发现新版本</div>
+            <div class="upd-title" id="updTitle"></div>
+            <div class="upd-cur" id="updCur"></div>
+          </div>
+        </div>
+        <div class="upd-sec"><span>✨ 更新内容</span><i id="updCnt"></i></div>
+        <div class="upd-notes" id="updNotes"></div>
+        <div class="upd-state" id="updState"></div>
+        <div class="upd-progress" id="updProgress"><i id="updBar"></i></div>
+        <button class="btn wide upd-go" id="updGo">立即更新</button>
+        <div class="upd-row">
+          <button class="btn ghost" id="updSkip">跳过这个版本</button>
+          <button class="btn ghost" id="updLater">稍后</button>
+        </div>
+      </div>
+    </div>
+    <div id="redeemFx" class="fx-wrap" hidden>
+      <div class="fx-card">
+        <div class="fx-glow"></div>
+        <div class="fx-ico" id="fxIco">💰</div>
+        <div class="fx-amt" id="fxAmt"></div>
+        <div class="fx-label" id="fxLabel"></div>
+        <div class="fx-sub" id="fxSub"></div>
+        <div class="fx-choice" id="fxChoice"></div>
+        <button class="btn wide" id="fxOk" type="button">收下</button>
+      </div>
+    </div>
+    <div id="settingsWrap" class="settings-wrap" hidden>
+      <div class="settings-panel">
+        <div class="set-head"><b>设置</b><button id="settingsClose" type="button">✕</button></div>
+        <div class="set-body">
+          <div class="set-sec">通用</div>
+          <button class="set-row" id="setNotice" type="button"><span>公告</span><em>查看 ›</em></button>
+          <button class="set-row" id="setSponsor" type="button"><span>赞赏榜</span><em>名单 · 申请上榜 ›</em></button>
+          <button class="set-row" id="setPerm" type="button"><span>权限检查</span><em>存储 / 服务 / 授权 ›</em></button>
+          <button class="set-row" id="setAi" type="button"><span>AI 接口 · 科普</span><em>操控 / 鉴挂 ›</em></button>
+          <button class="set-row" id="setUpdate" type="button"><span>检查更新</span><em id="setVer"></em></button>
+          <button class="set-row" id="setHot" type="button"><span>热更新（免安装）</span><em id="setHotState">检查 ›</em></button>
+          <button class="set-row" id="setHotClear" type="button"><span>还原内置界面</span><em>热更新回退 ›</em></button>
+          <button class="set-row" id="setPlugins" type="button"><span>插件市场</span><em>大家做的插件 ›</em></button>
+          <button class="set-row" id="setDouyin" type="button"><span>关注抖音</span><em>去关注 ›</em></button>
+
+          <div class="set-sec">外观</div>
+          <div class="set-block">
+            <div class="sb-title"><span>主题色</span><em id="setAccentName">琥珀</em></div>
+            <div class="swatches" id="setSwatches"></div>
+          </div>
+          <div class="set-block">
+            <div class="sb-title"><span>背景图</span><em id="setBgState">未设置</em></div>
+            <div class="bg-preview" id="bgPreview"><span id="bgPreviewEmpty">未设置背景图</span></div>
+            <div class="bg-actions">
+              <button class="mini-btn" id="setBg" type="button">选择图片</button>
+              <button class="mini-btn ghost" id="setBgClear" type="button">清除背景</button>
+            </div>
+            <div class="slider-row"><span>模糊</span><input type="range" id="bgBlur" min="0" max="24" step="1" value="0" /><b id="bgBlurVal">0</b></div>
+            <div class="slider-row"><span>压暗</span><input type="range" id="bgDim" min="0" max="90" step="5" value="55" /><b id="bgDimVal">55%</b></div>
+            <div class="slider-row"><span>磨砂</span><input type="range" id="bgFrost" min="0" max="24" step="2" value="0" /><b id="bgFrostVal">0</b></div>
+          </div>
+          <div class="set-block">
+            <div class="sb-title"><span>首页图标</span><em id="setLogoState">默认</em></div>
+            <div class="logo-edit">
+              <img id="logoPreview" src="img/app_logo.png" alt="" />
+              <button class="mini-btn" id="setLogo" type="button">选择图片</button>
+              <button class="mini-btn ghost" id="setLogoClear" type="button">恢复默认</button>
+            </div>
+          </div>
+          <button class="set-row" id="setReset" type="button"><span>恢复默认外观</span><em>↺</em></button>
+          <input type="file" id="setBgFile" accept="image/*" hidden />
+          <input type="file" id="setLogoFile" accept="image/*" hidden />
+
+          <div class="set-sec">插件</div>
+          <div class="set-note">插件系统施工中：后续在这里安装自定义功能卡片 / 脚本（学 dsh-go 的插件玩法）。</div>
+
+          <div class="set-sec">关于</div>
+          <button class="set-row" id="setStar" type="button"><span>GitHub 点个 Star</span><em>★ 支持一下 ›</em></button>
+          <div class="set-note" id="setAbout">浮光超自然工具箱</div>
+        </div>
+      </div>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script src="data/index.js" onerror="void 0"></script>
+    <script src="data/wardrobe.js"></script>
+    <script src="data/icons.js"></script>
+    <script src="js/util.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/updater.js"></script>
+    <script src="js/notice.js"></script>
+    <script src="rcd.js"></script>
+    <script src="data/sponsor_qr.js"></script>
+  <script src="js/list.js"></script>
+  </body>
+</html>

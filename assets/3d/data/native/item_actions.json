@@ -1,0 +1,342 @@
+{
+  "generated": "2026-12-25",
+  "count": 17,
+  "items": {
+    "10003": {
+      "class": "other",
+      "clips": {
+        "attack": [
+          "Shovel_AttackA_2"
+        ]
+      },
+      "sound": {
+        "attack": ""
+      }
+    },
+    "10095": {
+      "class": "consumable",
+      "clips": {
+        "use": [
+          "Can_DrinkIdle_1",
+          "Can_DrinkShake_1",
+          "Can_Drink_1",
+          "Can_Open_1"
+        ]
+      },
+      "sound": {
+        "use": ""
+      }
+    },
+    "10164": {
+      "class": "tool",
+      "clips": {
+        "takeout": "Female_Radio_TakeOut_1",
+        "idle": "Female_Radio_Idle_1"
+      },
+      "sound": {
+        "takeout": "",
+        "idle": ""
+      }
+    },
+    "10188": {
+      "class": "tool",
+      "clips": {
+        "use": [
+          "Jetpack_Backward_1",
+          "Jetpack_Down_1",
+          "Jetpack_Forward_1",
+          "Jetpack_IdleToUp_1",
+          "Jetpack_LandToUp_1",
+          "Jetpack_TakeOff _1"
+        ]
+      },
+      "sound": {
+        "use": "jetpack_start",
+        "useLoop": "jetpack_loop"
+      }
+    },
+    "10201": {
+      "class": "other",
+      "clips": {
+        "takeout": "Dagger_TakeOut_1",
+        "idle": "Dagger_IdleHold_1",
+        "attack": [
+          "Dagger_AttackA_1",
+          "Dagger_AttackB_1"
+        ]
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": ""
+      }
+    },
+    "10205": {
+      "class": "gun",
+      "clips": {
+        "takeout": "Gun_Nagan_TakeOut_1",
+        "idle": "Gun_Nagan_IdleHold_1",
+        "attack": [
+          "Gun_Nagan_AimShotNon_1",
+          "Gun_Nagan_AimShot_1",
+          "Gun_Nagan_FireNon_1",
+          "Gun_Nagan_Fire_1"
+        ],
+        "reload": "Gun_Nagan_ReloadA_1"
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": "shot_nagan",
+        "reload": "reload_nagan"
+      }
+    },
+    "10208": {
+      "class": "tool",
+      "clips": {
+        "takeout": "Bag_3_TakeOut_1",
+        "idle": "Bag_3_IdleHold_1"
+      },
+      "sound": {
+        "takeout": "",
+        "idle": ""
+      }
+    },
+    "10209": {
+      "class": "tool",
+      "clips": {
+        "takeout": "Bag_1_TakeOut_1",
+        "idle": "Bag_1_IdleHold_1"
+      },
+      "sound": {
+        "takeout": "",
+        "idle": ""
+      }
+    },
+    "10214": {
+      "class": "melee",
+      "clips": {
+        "takeout": "WoodSword_TakeOut_1",
+        "idle": "WoodSword_Idle_1",
+        "attack": [
+          "WoodSword_Attack_1b"
+        ],
+        "charge": [
+          "WoodSword_ChargedAttackLoop_1",
+          "WoodSword_ChargedAttack_1a",
+          "WoodSword_ChargedAttack_1b",
+          "WoodSword_ChargedAttack_1c"
+        ]
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": "woodsword",
+        "charge": "woodsword_charge",
+        "hit": "impact"
+      }
+    },
+    "10215": {
+      "class": "melee",
+      "clips": {
+        "takeout": "Whip_PutOut_1",
+        "idle": "Whip_Idle_1",
+        "attack": [
+          "Whip_Attack1_1",
+          "Whip_Attack2_1",
+          "Whip_Attack3_1",
+          "Whip_AttackReturn1_1",
+          "Whip_AttackReturn2_1",
+          "Whip_AttackReturn3_1"
+        ],
+        "charge": [
+          "Whip_ChargeAttack_1",
+          "Whip_ChargeIdle_1",
+          "Whip_ChargeRecycleIdle_1",
+          "Whip_ChargeRecycle_1",
+          "Whip_Charge_1"
+        ]
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": "whip",
+        "charge": "",
+        "hit": "impact"
+      }
+    },
+    "10217": {
+      "class": "melee",
+      "clips": {
+        "takeout": "Item_Spear_TakeOut_1",
+        "idle": "Item_Spear_Idle_1",
+        "attack": [
+          "Item_Spear_Attack_1a",
+          "Item_Spear_Attack_2a",
+          "Item_Spear_Attack_3",
+          "Item_Spear_Attack_4",
+          "Item_Spear_Attack_5a",
+          "Item_Spear_Attack_5b",
+          "Item_Spear_Attack_5c",
+          "Item_Spear_Attack_5d",
+          "Item_Spear_Attack_6a",
+          "Item_Spear_Attack_6b",
+          "Item_Spear_Attack_6c",
+          "Item_Spear_Attack_6d"
+        ]
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": "spear",
+        "hit": "impact",
+        "block": "spear_defense"
+      }
+    },
+    "10248": {
+      "class": "melee",
+      "clips": {
+        "takeout": "Ani_Item_Umbrella_1_TakeOut_1a",
+        "idle": "Ani_Item_Umbrella_1_Idle_1",
+        "attack": [
+          "Ani_Item_Umbrella_1_Attack_1a",
+          "Ani_Item_Umbrella_1_Attack_1b",
+          "Ani_Item_Umbrella_1_Attack_2a",
+          "Ani_Item_Umbrella_1_Attack_2b",
+          "Ani_Item_Umbrella_1_Attack_3",
+          "Ani_Item_Umbrella_2_Attack_1a",
+          "Ani_Item_Umbrella_2_Attack_1b",
+          "Ani_Item_Umbrella_2_Attack_2a",
+          "Ani_Item_Umbrella_2_Attack_2b",
+          "Ani_Item_Umbrella_2_Attack_3",
+          "Ani_Item_Umbrella_5_Attack_1a",
+          "Ani_Item_Umbrella_5_Attack_1b",
+          "Ani_Item_Umbrella_5_Attack_2a",
+          "Ani_Item_Umbrella_5_Attack_2b",
+          "Ani_Item_Umbrella_5_Attack_3",
+          "Ani_Item_Umbrellaclose_1_Attack_1a",
+          "Ani_Item_Umbrellaclose_1_Attack_1b",
+          "Ani_Item_Umbrellaclose_1_Attack_2a",
+          "Ani_Item_Umbrellaclose_1_Attack_2b",
+          "Ani_Item_Umbrellaclose_1_Attack_3",
+          "Ani_Item_Umbrellaclose_2_Attack_1a",
+          "Ani_Item_Umbrellaclose_2_Attack_1b",
+          "Ani_Item_Umbrellaclose_2_Attack_2a",
+          "Ani_Item_Umbrellaclose_2_Attack_2b",
+          "Ani_Item_Umbrellaclose_2_Attack_3",
+          "Ani_Item_Umbrellaclose_4_Attack_1a",
+          "Ani_Item_Umbrellaclose_4_Attack_2a",
+          "Ani_Item_Umbrellaclose_4_Attack_3",
+          "Ani_Item_Umbrellaclose_5_Attack_1a",
+          "Ani_Item_Umbrellaclose_5_Attack_1b",
+          "Ani_Item_Umbrellaclose_5_Attack_2a",
+          "Ani_Item_Umbrellaclose_5_Attack_2b",
+          "Ani_Item_Umbrellaclose_5_Attack_3",
+          "Item_Umbrellaclose_1_Attack_1b",
+          "Item_Umbrellaclose_1_Attack_2b",
+          "Item_Umbrellaclose_1_Attack_3"
+        ],
+        "use": [
+          "Ani_Item_Umbrella_1_Idletoclose_1",
+          "Ani_Item_Umbrella_1_Idletoopen_1",
+          "Ani_Item_Umbrella_2_Idletoclose_1",
+          "Ani_Item_Umbrella_2_Idletoopen_1",
+          "Ani_Item_Umbrella_5_Idletoclose_1",
+          "Ani_Item_Umbrella_5_Idletoopen_1",
+          "Item_Umbrella_4_Idletoclose_1",
+          "Item_Umbrella_4_Idletoopen_1"
+        ]
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": "umbrella",
+        "use": "umbrella_open",
+        "hit": "impact",
+        "block": "umbrella_defense",
+        "close": "umbrella_close"
+      }
+    },
+    "10269": {
+      "class": "consumable",
+      "clips": {
+        "idle": "Ani_Item_Needle_Idle_1",
+        "use": [
+          "Ani_Item_Needle_Use_1"
+        ]
+      },
+      "sound": {
+        "idle": "",
+        "use": ""
+      }
+    },
+    "10281": {
+      "class": "melee",
+      "clips": {
+        "takeout": "pipa_TakeOut",
+        "idle": "pipa_Play_1",
+        "attack": [
+          "pipa_Attack_1",
+          "pipa_Attack_2"
+        ]
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": "pipa",
+        "hit": "pipa_wave"
+      }
+    },
+    "10282": {
+      "class": "gun",
+      "clips": {
+        "takeout": "Gun_Nagan_TakeOut_1",
+        "idle": "Gun_Nagan_IdleHold_1",
+        "attack": [
+          "Gun_Nagan_AimShotNon_1",
+          "Gun_Nagan_AimShot_1",
+          "Gun_Nagan_FireNon_1",
+          "Gun_Nagan_Fire_1"
+        ],
+        "reload": "Gun_Nagan_ReloadA_1"
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": "shot_nagan",
+        "reload": "reload_nagan"
+      }
+    },
+    "400005": {
+      "class": "gun",
+      "clips": {
+        "idle": "ShotGun_IdleHold_1",
+        "attack": [
+          "ShotGun_AimFire_1",
+          "ShotGun_Fire_1"
+        ],
+        "reload": "ShotGun_Reloading_1"
+      },
+      "sound": {
+        "idle": "",
+        "attack": "shot_shotgun",
+        "reload": "reload_shotgun"
+      }
+    },
+    "sword": {
+      "class": "other",
+      "clips": {
+        "takeout": "Sword_TakeOut_1",
+        "idle": "Sword_Idle_1",
+        "attack": [
+          "Sword_AttackA_1"
+        ]
+      },
+      "sound": {
+        "takeout": "",
+        "idle": "",
+        "attack": ""
+      }
+    }
+  }
+}

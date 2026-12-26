@@ -1,0 +1,494 @@
+#view {
+  container-type: inline-size;
+}
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) auto auto;
+  gap: 3px 7px;
+  padding: 7px 6px;
+}
+.row .num {
+  display: none;
+}
+.portrait {
+  width: 32px;
+  height: 37px;
+  object-fit: cover;
+  border: 1px solid var(--c);
+  border-radius: 4px;
+  grid-row: span 2;
+  background: #232e3c;
+}
+.row .who {
+  color: var(--c);
+  font-weight: 600;
+}
+.row em {
+  font: 11px "Microsoft YaHei";
+  color: #dfc38e;
+}
+.meters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-column: 2/-1;
+  gap: 10px;
+  line-height: 1.2;
+}
+.meters small {
+  font-size: 10px;
+  display: block;
+  color: #cdd9e6;
+}
+.row .bar,
+.row .stamina {
+  display: block;
+  height: 3px;
+  border-radius: 1px;
+  margin-top: 3px;
+}
+#inventory,
+#costume,
+#replaytime {
+  position: absolute;
+  z-index: 2;
+}
+#inventory {
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+#slots {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+.slot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #182332d9, #101823b8);
+  border-radius: 5px;
+  border: 1px solid #e0ecff5e;
+  box-shadow: 0 1px 5px #0004;
+  width: clamp(42px, 5.55cqw, 68px);
+  aspect-ratio: 1;
+}
+.slot.selected {
+  background: #65502dbd;
+  border-color: #ffce83;
+  box-shadow:
+    inset 0 0 0 1px #ffdb9c,
+    0 1px 8px #0007;
+}
+.slot img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(1px 2px 1px #0007);
+}
+.slot .key {
+  position: absolute;
+  top: 3px;
+  left: 4px;
+  min-width: 9px;
+  padding: 0 2px;
+  font: bold 11px/13px Consolas;
+  border-radius: 3px;
+  color: rgba(255, 255, 255, 0.78);
+  background: rgba(0, 0, 0, 0.26);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+  z-index: 2;
+  pointer-events: none;
+}
+.slot.selected .key {
+  color: rgba(255, 231, 190, 0.95);
+  background: rgba(0, 0, 0, 0.3);
+}
+.slot .bullet {
+  font: 11px/14px Consolas;
+  color: #fff;
+  position: absolute;
+  right: 2px;
+  bottom: 7px;
+  padding: 0 3px;
+  background: #0b111bcc;
+  border-radius: 3px;
+}
+/* 槽位底部进度条：底槽 + 发光填充（<50% 琥珀、<25% 红） */
+.slot .slotbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 0 0 5px 5px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.slot .slotbar i {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 0 2px 2px 0;
+  background: linear-gradient(90deg, #f0cf94, #63ddbe);
+  box-shadow: 0 0 6px rgba(240, 207, 148, 0.55);
+  transition: width 0.2s;
+}
+.slot .slotbar i.mid { background: linear-gradient(90deg, #ffb35a, #f0cf94); }
+.slot .slotbar i.low { background: linear-gradient(90deg, #ff8f7e, #ffb35a); }
+.slot b {
+  font-size: 10px;
+  font-weight: 400;
+  white-space: normal;
+  padding: 6px 3px 0;
+}
+#caption,
+#replaytime,
+#costume,
+#feed {
+  background: #0e1622df;
+  border: 1px solid #a8b9cc47;
+  color: #f7d7a1;
+  border-radius: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+#caption {
+  margin: 0 auto 5px;
+  width: fit-content;
+  padding: 4px 9px;
+}
+#replaytime {
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 15px;
+  padding: 6px 24px;
+  letter-spacing: 1.5px;
+}
+#modes {
+  top: 58px;
+}
+#feed {
+  top: 93px;
+  bottom: auto;
+  max-width: 225px;
+  padding: 8px 10px;
+  white-space: normal;
+}
+#feed div {
+  background: transparent;
+  border: 0;
+  margin-top: 3px;
+  font-size: 12px;
+  padding: 0;
+  line-height: 1.6;
+  max-width: 210px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+#feed time {
+  font: 12px Consolas;
+  color: #ccd7e5;
+  margin-right: 6px;
+}
+#costume {
+  left: 16px;
+  bottom: 91px;
+  padding: 5px 9px;
+  max-width: 30%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #f4e3c8;
+}
+#subject {
+  min-width: 208px;
+  max-width: 25%;
+}
+.tactical #replaytime,
+.tactical #feed,
+.tactical #inventory,
+.tactical #costume {
+  display: none;
+}
+.tactical #modes {
+  top: 14px;
+}
+@container (max-width:850px) {
+  #subject {
+    display: none;
+  }
+  #costume {
+    left: 8px;
+    bottom: 10px;
+    font-size: 11px;
+    max-width: 22%;
+    white-space: normal;
+  }
+  #hud {
+    top: 14px;
+  }
+  #feed {
+    top: 87px;
+    max-width: 25%;
+  }
+  #feed div {
+    max-width: 100%;
+  }
+  #reset {
+    bottom: 10px;
+    right: 8px;
+    font-size: 11px;
+  }
+}
+@container (max-width:640px) {
+  #feed,
+  #costume,
+  #hud,
+  #reset {
+    display: none;
+  }
+  #modes {
+    font-size: 11px;
+    top: 44px;
+  }
+  #replaytime {
+    top: 8px;
+    padding: 5px 9px;
+    font-size: 12px;
+  }
+  .slot {
+    width: 10cqw;
+  }
+}
+
+/* ---- 回放/游戏时间：紧凑半透明卡片（贴近血条面板风格） ---- */
+#replaytime {
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: auto;
+  padding: 4px 10px;
+  background: rgba(11, 16, 26, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  color: #e8f0f8;
+  font: 11.5px/1.2 system-ui, "Microsoft YaHei", sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+  pointer-events: none;
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+#replaytime .rt-l {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+#replaytime b {
+  font-weight: 500;
+  font-size: 10px;
+  color: rgba(214, 226, 238, 0.6);
+}
+#replaytime i {
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+#replaytime .rt-l:last-child i {
+  color: #f5d7a3;
+}
+@media (max-width: 760px) {
+  #replaytime {
+    top: 6px;
+    padding: 3px 8px;
+    font-size: 11px;
+    gap: 7px;
+  }
+}
+
+/* ---- 技能栏（回放：技能图标 + 冷却进度/剩余秒 + 充能） ---- */
+#skillbar {
+  position: absolute;
+  z-index: 2;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  gap: 4px;
+  justify-content: flex-start;
+  touch-action: none;
+  cursor: grab;
+}
+#skillbar .sk {
+  position: relative;
+  width: clamp(34px, 4.3cqw, 52px);
+  aspect-ratio: 1;
+  border-radius: 6px;
+  border: 1px solid #e0ecff5e;
+  background: linear-gradient(145deg, #182332d9, #101823b8);
+  box-shadow: 0 1px 5px #0004;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+#skillbar .sk.ready {
+  border-color: #ffce83;
+  box-shadow: inset 0 0 0 1px #ffdb9c55, 0 1px 8px #0007;
+}
+#skillbar .sk.cast {
+  border-color: var(--tc, #8bc8ff);
+  box-shadow: 0 0 10px var(--tc, #8bc8ff);
+}
+#skillbar .sk img {
+  width: 84%;
+  height: 84%;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(1px 2px 1px #0007);
+}
+#skillbar .sk .nm {
+  font-size: 10px;
+  color: #dfe9f5;
+}
+#skillbar .sk .mask {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #0a1220cc;
+  pointer-events: none;
+}
+#skillbar .sk .sec {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: bold 12px/1 Consolas, monospace;
+  font-style: normal;
+  color: #fff;
+  text-shadow: 0 1px 2px #000;
+}
+#skillbar .sk.ready:not(.recharging) .sec {
+  display: none;
+}
+#skillbar .sk .cnt {
+  position: absolute;
+  top: 1px;
+  right: 2px;
+  font: bold 11px/13px Consolas, monospace;
+  color: #ffe6bf;
+  text-shadow: 0 1px 2px #000;
+}
+#skillToast {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 168px;
+  transform: translateX(-50%);
+  max-width: 86%;
+  padding: 6px 12px;
+  background: #0e1622e6;
+  border: 1px solid #8bc8ff;
+  border-radius: 7px;
+  text-align: center;
+  pointer-events: none;
+}
+#skillToast b {
+  font-size: 13px;
+  display: block;
+}
+#skillToast small {
+  display: block;
+  font-size: 11px;
+  color: #cfd9e6;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tactical #skillbar,
+.tactical #skillToast,
+.immersive #skillbar,
+.immersive #skillToast {
+  display: none !important;
+}
+@media (max-width: 760px) {
+  #skillbar .sk {
+    width: clamp(30px, 7.2cqw, 38px);
+  }
+  #skillbar .sk .sec {
+    font-size: 10px;
+  }
+  #skillToast {
+    bottom: 128px;
+  }
+}
+@container (max-width: 640px) {
+  #skillbar .sk {
+    width: 9cqw;
+  }
+}
+
+/* 技能充能 / 冷却返还 */
+#skillbar .sk.recharging .mask { opacity: .3; }
+#skillbar .sk.refund { box-shadow: 0 0 12px #7fe6a1, inset 0 0 0 1px #7fe6a1aa; }
+#skillbar .sk .cnt { font-size: 10px; }
+
+/* 技能冷却：指针扇形（顺时针）+ 右上角读秒 + 右下角剩余次数 */
+#skillbar .sk .mask {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: auto !important;
+  border-radius: inherit;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg calc(360deg - var(--cd, 0deg)),
+    rgba(8, 12, 20, 0.82) calc(360deg - var(--cd, 0deg)) 360deg
+  );
+}
+#skillbar .sk .sec {
+  inset: auto;
+  top: 1px;
+  right: 2px;
+  display: block;
+  font: bold 9px/11px Consolas, monospace;
+  color: #fff;
+  text-shadow: 0 1px 2px #000;
+  pointer-events: none;
+}
+#skillbar .sk .cnt {
+  top: auto;
+  bottom: 1px;
+  right: 2px;
+  font: bold 10px/12px Consolas, monospace;
+  color: #ffe6bf;
+  text-shadow: 0 1px 2px #000;
+}
+#skillToast i { display: block; font-style: normal; font-size: 10.5px; color: #ffd68f; letter-spacing: .3px; margin-top: 2px; }
+
+/* ---- 腰包展开层（选中腰包时在道具栏上方显示包内 6 格） ---- */
+#bagwrap {
+  margin: 0 auto 5px;
+  padding-bottom: 4px;
+  width: fit-content;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.22);
+}
+#baglabel {
+  font-size: 10.5px;
+  color: #f0cf94;
+  margin-bottom: 3px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 2px #000;
+}
+#bagslots { display: flex; gap: 4px; justify-content: center; }
+#bagslots .slot { width: clamp(36px, 4.7cqw, 56px); }

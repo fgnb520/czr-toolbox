@@ -1,0 +1,162 @@
+/* ============================================================
+   浮光超自然工具箱 · GitHub Glass UI 主题
+   借鉴 GitHub Dark（Primer）配色 + 玻璃质感；可被用户主题 CSS 覆盖
+   ============================================================ */
+:root { color-scheme: dark; }
+html, body {
+  background: #0d1117 !important;
+  color: #e6edf3 !important;
+}
+body {
+  background-image:
+    radial-gradient(900px 520px at 50% -12%, rgba(56,139,253,.14), transparent 62%),
+    linear-gradient(180deg, #0d1117 0%, #090c12 100%) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 顶栏：GitHub header 风格 */
+header {
+  background: rgba(13,17,23,.72) !important;
+  border-bottom: 1px solid rgba(240,246,252,.10) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
+}
+header h1 { color: #e6edf3 !important; font-weight: 600; letter-spacing: .5px; font-size: 15px; }
+header button {
+  background: rgba(22,27,34,.7) !important;
+  border: 1px solid rgba(240,246,252,.12) !important;
+  color: #e6edf3 !important;
+  border-radius: 8px !important;
+}
+
+/* 首页头部：logo + 标题 + 版本徽标 */
+.h3-top {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px 12px !important;
+  padding: 6px 2px 14px !important;
+}
+.h3-logo { width: 46px !important; height: 46px !important; border-radius: 12px !important; box-shadow: 0 0 0 1px rgba(240,246,252,.12), 0 6px 18px rgba(0,0,0,.4) !important; }
+.h3-logo img { border-radius: 12px !important; }
+.h3-tt { flex: 1 1 auto !important; min-width: 0 !important; }
+.h3-tt h2 { font-size: 18px !important; font-weight: 600 !important; letter-spacing: .5px !important; margin: 0 !important; white-space: nowrap; color: #e6edf3 !important; }
+.h3-tt p { margin: 3px 0 0 !important; font-size: 12px !important; color: #7d8590 !important; }
+.h3-ver {
+  flex: none; font-size: 10.5px !important; letter-spacing: .3px; color: #8b949e !important;
+  padding: 2px 8px !important; border-radius: 999px !important;
+  border: 1px solid rgba(240,246,252,.14) !important; background: rgba(22,27,34,.8) !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* 公告条：GitHub 通知块，不挤压文字 */
+.home-notice {
+  display: flex !important; flex-wrap: wrap !important; align-items: center !important; gap: 8px 10px !important;
+  padding: 12px 14px !important; border-radius: 12px !important;
+  border: 1px solid rgba(56,139,253,.28) !important;
+  background: rgba(22,27,34,.66) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  backdrop-filter: blur(16px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(240,246,252,.06) !important;
+}
+.home-notice::before { display: none !important; }
+.home-notice .nh-badge {
+  order: 0 !important; font-size: 10px !important; letter-spacing: .5px !important;
+  padding: 2px 8px !important; border-radius: 999px !important;
+  color: #58a6ff !important; background: rgba(56,139,253,.14) !important; border: 1px solid rgba(56,139,253,.4) !important;
+}
+.home-notice .nh-text {
+  order: 2 !important; flex: 1 1 100% !important; font-size: 12px !important; line-height: 1.65 !important; color: #c9d1d9 !important;
+  display: -webkit-box !important; -webkit-line-clamp: 3 !important; -webkit-box-orient: vertical; overflow: hidden;
+}
+.home-notice button {
+  order: 1 !important; margin-left: auto !important; font-size: 11px !important; padding: 5px 12px !important; border-radius: 999px !important;
+  background: rgba(56,139,253,.16) !important; border: 1px solid rgba(56,139,253,.45) !important; color: #79c0ff !important;
+}
+
+/* 分区标题 */
+.home-sec { color: #7d8590 !important; font-size: 11px !important; letter-spacing: 1px !important; }
+.home-sec::after { background: linear-gradient(90deg, rgba(240,246,252,.1), transparent) !important; }
+
+/* 功能卡片 */
+.h3-feature, .h3-cell {
+  background: rgba(22,27,34,.62) !important;
+  border: 1px solid rgba(240,246,252,.1) !important;
+  border-radius: 12px !important;
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: inset 0 1px 0 rgba(240,246,252,.05), 0 4px 16px rgba(0,0,0,.25) !important;
+  transition: border-color .15s ease, background .15s ease, transform .1s ease;
+}
+.h3-feature:active, .h3-cell:active { transform: scale(.99); }
+.h3-feature:hover, .h3-cell:not(.soon):hover { border-color: rgba(56,139,253,.45) !important; background: rgba(22,27,34,.8) !important; }
+.h3-feature .f-ico, .h3-cell .c-ico {
+  background: rgba(56,139,253,.1) !important; border: 1px solid rgba(56,139,253,.28) !important; border-radius: 9px !important;
+  filter: grayscale(.35) saturate(.8);
+}
+.h3-feature .f-body b, .h3-cell b { color: #e6edf3 !important; font-weight: 600 !important; font-size: 14px !important; }
+.h3-feature .f-body small, .h3-cell small { color: #7d8590 !important; font-size: 11.5px !important; }
+.h3-feature .f-go { color: #58a6ff !important; }
+.h3-cell.soon { opacity: .55 !important; border-style: dashed !important; }
+
+/* 设置抽屉：GitHub 设置列表风 */
+.settings-wrap { background: rgba(1,4,9,.6) !important; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.settings-panel {
+  background: #0d1117 !important;
+  border-left: 1px solid rgba(240,246,252,.12) !important;
+  box-shadow: -20px 0 70px rgba(0,0,0,.6) !important;
+}
+.set-head b { color: #e6edf3 !important; font-weight: 600 !important; }
+.set-head button { color: #8b949e !important; }
+.set-sec { color: #7d8590 !important; font-size: 11px !important; letter-spacing: 1px !important; margin: 16px 4px 8px !important; }
+.set-row {
+  background: rgba(22,27,34,.6) !important;
+  border: 1px solid rgba(240,246,252,.1) !important;
+  border-radius: 10px !important;
+  color: #e6edf3 !important;
+  margin-bottom: 6px !important;
+  padding: 11px 12px !important;
+  font-size: 13px !important;
+}
+.set-row em { color: #8b949e !important; }
+.set-row:hover { border-color: rgba(56,139,253,.4) !important; background: rgba(22,27,34,.85) !important; }
+.set-block {
+  background: rgba(22,27,34,.6) !important;
+  border: 1px solid rgba(240,246,252,.1) !important;
+  border-radius: 10px !important;
+  padding: 12px !important;
+}
+.sb-title { color: #e6edf3 !important; }
+.sb-title em { color: #8b949e !important; }
+.sthint, .set-note { color: #7d8590 !important; }
+
+/* 弹窗 / 对话框通用玻璃 */
+.settings-wrap .set-btn, .btn { border-radius: 8px !important; }
+
+/* ================= 全玻璃面板（高级版） ================= */
+.h3-feature, .h3-cell, .home-notice, .settings-panel, .set-block, .notice-card,
+.st-card, .st-modal .st-card, .st-modal .st-mcard, #czrConfirm .st-card {
+  background: linear-gradient(158deg, rgba(28,36,48,.52), rgba(13,17,23,.34)) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(180%) !important;
+  backdrop-filter: blur(28px) saturate(180%) !important;
+  border: 1px solid rgba(240,246,252,.14) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), inset 0 -1px 0 rgba(255,255,255,.05), 0 16px 46px rgba(0,0,0,.5) !important;
+}
+.settings-panel { background: linear-gradient(170deg, rgba(20,27,37,.66), rgba(11,15,21,.55)) !important; }
+.set-row { background: rgba(255,255,255,.045) !important; border-color: rgba(240,246,252,.1) !important; }
+.set-row:hover { background: rgba(56,139,253,.1) !important; }
+.notice-wrap, .settings-wrap { -webkit-backdrop-filter: blur(10px) saturate(140%); backdrop-filter: blur(10px) saturate(140%); }
+
+/* 自定义背景图（设置→背景图）穿透玻璃主题 */
+body.has-bg {
+  background-image: var(--bg-img) !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+body.has-bg .h3-feature, body.has-bg .h3-cell, body.has-bg .home-notice, body.has-bg .settings-panel,
+body.has-bg .set-block, body.has-bg .notice-card, body.has-bg .st-card {
+  background: linear-gradient(158deg, rgba(20,28,40,.42), rgba(8,12,18,.30)) !important;
+}
+body.has-bg::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(1000px 600px at 50% 0%, rgba(6,10,16,.28), rgba(6,10,16,.72)); }

@@ -1,0 +1,806 @@
+{
+ "prefabs": {
+  "u_npc_giant_2_ugc": {
+   "closuredeps": 85,
+   "missingDeps": [
+    "e52d9c93ed4a6a8ff3dfc741284d286e",
+    "f1d58ebc4c677d178e1b4fa14aa54df4",
+    "6adc71574bafa8243905711be79702d8",
+    "7a5c62e8a96e2d1f1337ba5361a6a266",
+    "49f871a1070a69f89199d14806185ba5",
+    "4f9b4e8799007e74726f6bbebe34ad6f",
+    "10f6c6fd7a6483a2aadfd0d862dc09e2",
+    "4eaba5ba32080e3f020b867a141e24c1",
+    "2e67accfb9e0814b69204895fc0a3d7a",
+    "bc9070f12ad9cdae06c1fe087ec30216",
+    "90d1f40c74e4f5e815fe227d8d68e199",
+    "b071b2b4d21ee69d5215678e9840ddf4",
+    "f477bb8dbbefc54a7008aab3333948cb",
+    "caa779f01d56661b335fba83bd6567b9",
+    "f3debfa8dcda5ad689f2e6dd63b6aa6c",
+    "96d7551642467572e905712ab018f821",
+    "fccb22889ba2abc71df47263d40b45be",
+    "9a0b4ed9c816aabd6ff9f92102887eb8",
+    "3210887e8ceafae19773e652c609cc61",
+    "2a8ffcabe0a9544876e26d63bd77fe75",
+    "dafd2f83cd3f252f1290ab22ec2beaa7",
+    "8a72ce5b9c098675cff335943652addb",
+    "f6cc51246fffedfa7b229b3cc3a2e0be",
+    "e4c140b3221588adc4edcd7920796b8b",
+    "be5ef39e71b6ea532934dbf42596a67a",
+    "ad862ccb28d1840967102b0113b28d87",
+    "4f3998ab016567887cc7da4342d96548",
+    "f6e7048c8137a5209d5a7f0151339595",
+    "9aa6ef8a54f11ec0d3bb1cf6064c7153",
+    "19339228a3a3172e995b9daeb9483dd6",
+    "b51da8eb4557b8629b62c1d5679175e3",
+    "ebc4628ccd04e4f6bc56491eba880a30",
+    "91dc1646cafe4ea3ece012dd388b80c8",
+    "2c5d8a750c9cae76247c9836f9bd7bb6",
+    "bc156b36834514d529daa0aaef908c02",
+    "def8cef48057cec3178c637e2d9c6f92",
+    "f89321cf945130987fa267f1dc6198e8"
+   ],
+   "extractable": true
+  }
+ },
+ "models": {
+  "mon_giant_2": {
+   "file": "assets/3d/data/models/mon_giant_2.js",
+   "prefab": "u_npc_giant_2_ugc",
+   "lod": "LOD0",
+   "boneCount": 118,
+   "parts": [
+    {
+     "name": "Mod_Npc_Giant_2_1_LOD0",
+     "mesh": "Mod_Npc_Giant_2_1_LOD0",
+     "verts": 9278,
+     "tris": 14364,
+     "groups": 2,
+     "textures": [
+      "Tex_Npc_Giant_3_2_D",
+      "Tex_Npc_Giant_3_1_D"
+     ],
+     "localBones": 104
+    },
+    {
+     "name": "Mod_Npc_Giant_2_2_LOD0",
+     "mesh": "Mod_Npc_Giant_2_2_LOD0",
+     "verts": 730,
+     "tris": 1124,
+     "groups": 2,
+     "textures": [
+      "Tex_Npc_Giant_3_2_D",
+      "Tex_Npc_Giant_3_2_D"
+     ],
+     "localBones": 17
+    }
+   ],
+   "verts": 10008,
+   "tris": 15488,
+   "images": [
+    "Tex_Npc_Giant_3_2_D",
+    "Tex_Npc_Giant_3_1_D"
+   ],
+   "missingDeps": [
+    "e52d9c93ed4a6a8ff3dfc741284d286e",
+    "f1d58ebc4c677d178e1b4fa14aa54df4",
+    "6adc71574bafa8243905711be79702d8",
+    "7a5c62e8a96e2d1f1337ba5361a6a266",
+    "49f871a1070a69f89199d14806185ba5",
+    "4f9b4e8799007e74726f6bbebe34ad6f",
+    "10f6c6fd7a6483a2aadfd0d862dc09e2",
+    "4eaba5ba32080e3f020b867a141e24c1",
+    "2e67accfb9e0814b69204895fc0a3d7a",
+    "bc9070f12ad9cdae06c1fe087ec30216",
+    "90d1f40c74e4f5e815fe227d8d68e199",
+    "b071b2b4d21ee69d5215678e9840ddf4",
+    "f477bb8dbbefc54a7008aab3333948cb",
+    "caa779f01d56661b335fba83bd6567b9",
+    "f3debfa8dcda5ad689f2e6dd63b6aa6c",
+    "96d7551642467572e905712ab018f821",
+    "fccb22889ba2abc71df47263d40b45be",
+    "9a0b4ed9c816aabd6ff9f92102887eb8",
+    "3210887e8ceafae19773e652c609cc61",
+    "2a8ffcabe0a9544876e26d63bd77fe75",
+    "dafd2f83cd3f252f1290ab22ec2beaa7",
+    "8a72ce5b9c098675cff335943652addb",
+    "f6cc51246fffedfa7b229b3cc3a2e0be",
+    "e4c140b3221588adc4edcd7920796b8b",
+    "be5ef39e71b6ea532934dbf42596a67a",
+    "ad862ccb28d1840967102b0113b28d87",
+    "4f3998ab016567887cc7da4342d96548",
+    "f6e7048c8137a5209d5a7f0151339595",
+    "9aa6ef8a54f11ec0d3bb1cf6064c7153",
+    "19339228a3a3172e995b9daeb9483dd6",
+    "b51da8eb4557b8629b62c1d5679175e3",
+    "ebc4628ccd04e4f6bc56491eba880a30",
+    "91dc1646cafe4ea3ece012dd388b80c8",
+    "2c5d8a750c9cae76247c9836f9bd7bb6",
+    "bc156b36834514d529daa0aaef908c02",
+    "def8cef48057cec3178c637e2d9c6f92",
+    "f89321cf945130987fa267f1dc6198e8"
+   ],
+   "warnings": [],
+   "canonicalBones": [
+    "Pelvis",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "Neck",
+    "Head",
+    "L Thigh",
+    "L Calf",
+    "L Foot",
+    "L Clavicle",
+    "L UpperArm",
+    "L Forearm",
+    "L Hand",
+    "R Thigh",
+    "R Calf",
+    "R Foot",
+    "R Clavicle",
+    "R UpperArm",
+    "R Forearm",
+    "R Hand"
+   ],
+   "compatible20Bone": true
+  }
+ },
+ "localPrefabs": {
+  "u_npc_ailurus_1_ugc": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "6bd6d4763405509ada7cf42b7c598e39",
+    "35475ed652fb22d9764d11f2109b8c6f_1",
+    "624eff844f29f45d867fea3a839fd3ad",
+    "8884bed0d797d33555c87816838d2aca",
+    "6e00a9b36aef08b7a927e95c67e24c42",
+    "4ff2667279d32455a052abb846ed238f",
+    "35475ed652fb22d9764d11f2109b8c6f",
+    "2f7e1c79ef62b8829eb490d9e10390e8",
+    "01d798651e01050bea3de156a34c0e89",
+    "5f83467e72457d04c634c60b4e2e471a",
+    "80c23d84521400e3ddb0e13f3b4a3e8c"
+   ],
+   "missingCount": 12,
+   "parts": [
+    {
+     "name": "Mod_Npc_Ailurus_Eye_2_LOD0",
+     "bones": 16,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-36601cd8dc07dc84f68ba2c88a908424 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Ailurus_LOD0",
+     "bones": 43,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-36601cd8dc07dc84f68ba2c88a908424 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Ailurus_2_LOD0",
+     "bones": 87,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-e9f486a77eac6dffba653576ae7d9de6 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Ailurus_Eye_LOD0",
+     "bones": 4,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-36601cd8dc07dc84f68ba2c88a908424 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_ailurus_1_ugc_2": {
+   "missingDeps": [
+    "6bd6d4763405509ada7cf42b7c598e39",
+    "8884bed0d797d33555c87816838d2aca",
+    "6e00a9b36aef08b7a927e95c67e24c42"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Ailurus_Eye_2_LOD0",
+     "bones": 16,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-36601cd8dc07dc84f68ba2c88a908424 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Ailurus_LOD0",
+     "bones": 43,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-36601cd8dc07dc84f68ba2c88a908424 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Ailurus_Eye_LOD0",
+     "bones": 4,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-36601cd8dc07dc84f68ba2c88a908424 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_bride_ugc": {
+   "missingDeps": [
+    "2aaef0479b0ded6a3e8a513d9f695d72",
+    "f567cc3d3036913da792e2844de6a257",
+    "5f3fa60f1a60e4d278d3b038d4863d21",
+    "092e6ccf02822200348cb6f2e82166e2",
+    "b4fcc55c81f9405fceecc173ff534da2",
+    "58ff0d9d17f5334da189665ceacf595f",
+    "51621b80388f71cb68b934ed042d3587"
+   ],
+   "missingCount": 7,
+   "parts": [
+    {
+     "name": "Mod_Npc_Bride_Suit_1_LOD0",
+     "bones": 81,
+     "materials": 2,
+     "mesh": "ERR:FileNotFoundError('File cab-8e9d5035409c5e6bb390cd46ace7f861 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Bride_Suit_2_LOD0",
+     "bones": 9,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-8e9d5035409c5e6bb390cd46ace7f861 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Bride_Suit_3_LOD0",
+     "bones": 10,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-8e9d5035409c5e6bb390cd46ace7f861 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_Bride_Face_LOD0",
+     "bones": 28,
+     "materials": 2,
+     "mesh": "ERR:FileNotFoundError('File cab-8e9d5035409c5e6bb390cd46ace7f861 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_crowman_ugc": {
+   "missingDeps": [
+    "7cfd8df9162720685d3c62f12839fcd5",
+    "c51fca4764747f7b48e12d564861ea3f"
+   ],
+   "missingCount": 2,
+   "parts": [
+    {
+     "name": "Mod_Npc_CrowMan_LOD0",
+     "bones": 105,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-1c8d1bfb703dccd55414d07a30780482 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_exit8_1": {
+   "missingDeps": [
+    "8f3c2e4e283e6a9f7f9fff055b8a1e20",
+    "1c874d0811c4b7458f369b781c64e1a7"
+   ],
+   "missingCount": 2,
+   "parts": [
+    {
+     "name": "Mod_Npc_Exit8_1_LOD0",
+     "bones": 52,
+     "materials": 3,
+     "mesh": "ERR:FileNotFoundError('File cab-240951b105233a04ace71019c915b4c7 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_exit8_2": {
+   "missingDeps": [
+    "8f3c2e4e283e6a9f7f9fff055b8a1e20",
+    "1c874d0811c4b7458f369b781c64e1a7"
+   ],
+   "missingCount": 2,
+   "parts": [
+    {
+     "name": "Mod_Npc_Exit8_1_LOD0",
+     "bones": 52,
+     "materials": 3,
+     "mesh": "ERR:FileNotFoundError('File cab-240951b105233a04ace71019c915b4c7 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_exit8_3": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "104ae8a0b63bae303e87f260f2c2b739"
+   ],
+   "missingCount": 2,
+   "parts": [
+    {
+     "name": "Mod_Npc_Exit8_3_LOD0",
+     "bones": 55,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-57431b2c58331f99d80a959f3326c54e not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_exit8_4": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "ddc41cf1e2a09214b8fed9e3d2e5b992"
+   ],
+   "missingCount": 2,
+   "parts": [
+    {
+     "name": "Mod_Npc_Exit8_2_LOD0",
+     "bones": 52,
+     "materials": 2,
+     "mesh": "ERR:FileNotFoundError('File cab-fa2ff71f99c4183e5185956cab0d92e2 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_femalecorpse_1_ugc": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "9e740e8143d30655085f65c9e0b65893",
+    "f5a25d7e1c58e4a1d106a883a7f5123c",
+    "8ed4eab709286b676e9e8f02e95688c7",
+    "216c2c8fb2067ef17f165b4eb1140fda",
+    "6741d5bec9c277d42cbac2ab969b98a4",
+    "44483fe57feb31774bbdbffec2f4caeb",
+    "eb26d4fbd2b2c73b967fe7105f155959",
+    "ff82631ba16aedcedd03c78cf0f4e82b",
+    "b071b2b4d21ee69d5215678e9840ddf4",
+    "fccb22889ba2abc71df47263d40b45be",
+    "fd0c57c3361fcc467ce07526c055a6e6",
+    "9063b66e3490a8fa90ea0edda8e47988",
+    "c9350cfd2e6485b61bad504b36301a87",
+    "8a72ce5b9c098675cff335943652addb",
+    "be5ef39e71b6ea532934dbf42596a67a",
+    "f6e7048c8137a5209d5a7f0151339595",
+    "49f871a1070a69f89199d14806185ba5",
+    "0dce10e570c497370b1d9f6e8a30097b",
+    "96d7551642467572e905712ab018f821",
+    "7a5c62e8a96e2d1f1337ba5361a6a266",
+    "f6f9b013efe641d50a98c6fca3e606d6",
+    "8b08f792043b7409bfd8953ff460f962",
+    "4ef10bb01894107a717894b592fb3b1e"
+   ],
+   "missingCount": 24,
+   "parts": [
+    {
+     "name": "Mod_Npc_FemaleCorpse_Body_LOD0",
+     "bones": 137,
+     "materials": 2,
+     "mesh": "ERR:FileNotFoundError('File cab-3655efa15a144af7e45914b4df5d5e79 not found in /root/"
+    },
+    {
+     "name": "Mod_Npc_FemaleCorpse_Face_LOD0",
+     "bones": 29,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-3655efa15a144af7e45914b4df5d5e79 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_giant_2_ugc": {
+   "missingDeps": [
+    "2a8ffcabe0a9544876e26d63bd77fe75",
+    "19339228a3a3172e995b9daeb9483dd6",
+    "91dc1646cafe4ea3ece012dd388b80c8",
+    "f3debfa8dcda5ad689f2e6dd63b6aa6c",
+    "f6e7048c8137a5209d5a7f0151339595",
+    "96d7551642467572e905712ab018f821",
+    "bc9070f12ad9cdae06c1fe087ec30216",
+    "b51da8eb4557b8629b62c1d5679175e3",
+    "f89321cf945130987fa267f1dc6198e8",
+    "b071b2b4d21ee69d5215678e9840ddf4",
+    "8a72ce5b9c098675cff335943652addb",
+    "ebc4628ccd04e4f6bc56491eba880a30",
+    "f1d58ebc4c677d178e1b4fa14aa54df4",
+    "be5ef39e71b6ea532934dbf42596a67a",
+    "2e67accfb9e0814b69204895fc0a3d7a",
+    "49f871a1070a69f89199d14806185ba5",
+    "e52d9c93ed4a6a8ff3dfc741284d286e",
+    "4eaba5ba32080e3f020b867a141e24c1",
+    "fccb22889ba2abc71df47263d40b45be",
+    "caa779f01d56661b335fba83bd6567b9",
+    "f477bb8dbbefc54a7008aab3333948cb",
+    "bc156b36834514d529daa0aaef908c02",
+    "9a0b4ed9c816aabd6ff9f92102887eb8",
+    "e4c140b3221588adc4edcd7920796b8b",
+    "3210887e8ceafae19773e652c609cc61",
+    "4f3998ab016567887cc7da4342d96548",
+    "7a5c62e8a96e2d1f1337ba5361a6a266",
+    "9aa6ef8a54f11ec0d3bb1cf6064c7153",
+    "4f9b4e8799007e74726f6bbebe34ad6f",
+    "10f6c6fd7a6483a2aadfd0d862dc09e2",
+    "def8cef48057cec3178c637e2d9c6f92",
+    "ad862ccb28d1840967102b0113b28d87",
+    "dafd2f83cd3f252f1290ab22ec2beaa7",
+    "f6cc51246fffedfa7b229b3cc3a2e0be",
+    "90d1f40c74e4f5e815fe227d8d68e199",
+    "6adc71574bafa8243905711be79702d8",
+    "2c5d8a750c9cae76247c9836f9bd7bb6"
+   ],
+   "missingCount": 37,
+   "parts": [
+    {
+     "name": "Mod_Npc_Giant_2_1_LOD0",
+     "bones": 104,
+     "materials": 3,
+     "mesh": "Mod_Npc_Giant_2_1_LOD0",
+     "verts": 9278,
+     "tris": 14364,
+     "bindpose": 104,
+     "submeshes": 2,
+     "textures": [
+      "Tex_Npc_Giant_3_2_D",
+      "Tex_Npc_Giant_3_1_D"
+     ]
+    },
+    {
+     "name": "Mod_Npc_Giant_2_2_LOD0",
+     "bones": 17,
+     "materials": 2,
+     "mesh": "Mod_Npc_Giant_2_2_LOD0",
+     "verts": 730,
+     "tris": 1124,
+     "bindpose": 17,
+     "submeshes": 2,
+     "textures": [
+      "Tex_Npc_Giant_3_2_D",
+      "Tex_Npc_Giant_3_2_D"
+     ]
+    }
+   ],
+   "meshOk": true,
+   "texturesOk": true
+  },
+  "u_npc_jiangshi_1_ugc": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "19aa9a9ef45d7584ea62b69521c2b501",
+    "d33f7c8284ce5959c305a72494f3fdd8",
+    "7a82accdc67e2a9cb1bab7a80c67173c",
+    "48bc56485a37adb998709bebf4043edc",
+    "4a55a950ee275154964915036b10b6d6",
+    "c2192266a779a30de3be08bbb08fa79f"
+   ],
+   "missingCount": 7,
+   "parts": [
+    {
+     "name": "Mod_NPC_Jiangshi_LOD0",
+     "bones": 109,
+     "materials": 2,
+     "mesh": "ERR:FileNotFoundError('File cab-8ecdf2477f4e9a695ec40f767cc47818 not found in /root/"
+    },
+    {
+     "name": "Mod_Item_Amulet_2_2_LOD0",
+     "bones": 6,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-8ecdf2477f4e9a695ec40f767cc47818 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_marmot_ugc": {
+   "missingDeps": [
+    "c534d499385bba23869b8012e3883bc9"
+   ],
+   "missingCount": 1,
+   "parts": [
+    {
+     "name": "Mod_Npc_Marmot_LOD0",
+     "bones": 117,
+     "materials": 11,
+     "mesh": "Mod_Npc_Marmot_LOD0",
+     "verts": 4075,
+     "tris": 6458,
+     "bindpose": 119,
+     "submeshes": 1,
+     "textures": [
+      "Tex_Npc_Marmot_1_D"
+     ]
+    }
+   ],
+   "meshOk": true,
+   "texturesOk": true
+  },
+  "u_npc_puppet_ugc": {
+   "missingDeps": [
+    "71a029f8f9c2dbcbde3870a3d1f130f9_1",
+    "6e8ac225005fb9ce9875c1c092aa4ad0",
+    "71a029f8f9c2dbcbde3870a3d1f130f9"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Pupper_Lod_0",
+     "bones": 37,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-7d2ad0782891fc5d8f47e72e44a231ac not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_wolf_ugc": {
+   "missingDeps": [
+    "46d0a43e9dc38249a502960c561bc433",
+    "a8e4c1f9c0f042b3a231b33ba3249af4",
+    "2732bcedbd31a1391bbe80a6ad6f8e6c",
+    "6741d5bec9c277d42cbac2ab969b98a4",
+    "19339228a3a3172e995b9daeb9483dd6",
+    "ac101281d5b2a2c6428d8fafa45940a1",
+    "15b6555508b4692c4540d6686add4e16",
+    "1a85cc2c0f07813949af864eb40dd4f3",
+    "caa779f01d56661b335fba83bd6567b9",
+    "9ac52631334dd1ba959191680e214282",
+    "9a0b4ed9c816aabd6ff9f92102887eb8",
+    "953d5f2dd6810cfda1ea854d57da473a",
+    "8e4c3e5a345d7c8fbb6b7c5e178e2ebe",
+    "e9221c816eab8b8116386591e8f2f86b",
+    "d9117b04ddf7902adc03330fe39d9c26",
+    "fd6f31d4bdb61f0222056b020f0daee0",
+    "f1d58ebc4c677d178e1b4fa14aa54df4",
+    "0c256bbc3a17fc10074a52f583c4fd46",
+    "e52d9c93ed4a6a8ff3dfc741284d286e",
+    "378bdb5a8bb0f8cb7b8723e3acc91c60",
+    "b1bce8c5984445a465c32c4c63f85f31"
+   ],
+   "missingCount": 21,
+   "parts": [
+    {
+     "name": "Mod_Npc_Wolf_LOD0",
+     "bones": 81,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-d71006c98909bbbd2fedd5e993b562f8 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_1": {
+   "missingDeps": [
+    "0c7b92cf1cb3e2e14e3a79682b67d110",
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "06946762deca27eefa66904a15b9bff0"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_1_LOD0",
+     "bones": 53,
+     "materials": 3,
+     "mesh": "ERR:FileNotFoundError('File cab-f8ef1b89685a081ef0e8568ccc9edfda not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_10": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "6ec843d8f2bd6d24eab6f67353aca210",
+    "b66dd4af285e708c9b72cf08fa10680a"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_3_LOD0",
+     "bones": 53,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-d2459edceda271a343d1f1a751a2397c not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_11": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "7043e7703656ef0345db0b7f1c282fa7",
+    "e3ad8ccece82bae4364e88de2d7f65dc",
+    "7ad0dba3000371a1149b93e34d611d7d"
+   ],
+   "missingCount": 4,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_5_LOD0",
+     "bones": 64,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-0abee01c95b751c69e382d778be8db3e not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_12": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "635b3913e3142ea40a84d75c0e21a651"
+   ],
+   "missingCount": 2,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_6_LOD0",
+     "bones": 53,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-240951b105233a04ace71019c915b4c7 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_2": {
+   "missingDeps": [
+    "0c7b92cf1cb3e2e14e3a79682b67d110",
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "56f802ea5dfff1d5964a1553a34ebc3a"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_2_LOD0",
+     "bones": 53,
+     "materials": 2,
+     "mesh": "ERR:FileNotFoundError('File cab-8ec9138e6e686772a724668e1427c8c4 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_3": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "8df52817e4bc419f69e874f3e8e221cd",
+    "b66dd4af285e708c9b72cf08fa10680a"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_3_LOD0",
+     "bones": 53,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-d2459edceda271a343d1f1a751a2397c not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_4": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "5b737051eddedd19d5848fcc6549c5ed"
+   ],
+   "missingCount": 2,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_7_LOD0",
+     "bones": 54,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-af970bfc6fd465f3f205864a6a330924 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_5": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "c33e745e2bf49933ba582b60656ede6a",
+    "7043e7703656ef0345db0b7f1c282fa7",
+    "e3ad8ccece82bae4364e88de2d7f65dc"
+   ],
+   "missingCount": 4,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_5_LOD0",
+     "bones": 64,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-0abee01c95b751c69e382d778be8db3e not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_6": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "7043e7703656ef0345db0b7f1c282fa7",
+    "6d3dc51fb3441d0f16852e949c3aaad1",
+    "e3ad8ccece82bae4364e88de2d7f65dc"
+   ],
+   "missingCount": 4,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_5_LOD0",
+     "bones": 64,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-0abee01c95b751c69e382d778be8db3e not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_7": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "5b737051eddedd19d5848fcc6549c5ed",
+    "039859178cb068bbf18a202fa35f7bc0"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_7_LOD0",
+     "bones": 54,
+     "materials": 1,
+     "mesh": "ERR:FileNotFoundError('File cab-af970bfc6fd465f3f205864a6a330924 not found in /root/"
+    }
+   ],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_8": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "7624cdbea52abd5bd8202517243a62e8"
+   ],
+   "missingCount": 2,
+   "parts": [],
+   "meshOk": false,
+   "texturesOk": false
+  },
+  "u_npc_zombie_9": {
+   "missingDeps": [
+    "1c874d0811c4b7458f369b781c64e1a7",
+    "c33e745e2bf49933ba582b60656ede6a",
+    "7043e7703656ef0345db0b7f1c282fa7"
+   ],
+   "missingCount": 3,
+   "parts": [
+    {
+     "name": "Mod_Npc_Zombie_9_LOD0",
+     "bones": 35,
+     "materials": 1,
+     "mesh": "Mod_Npc_Zombie_9_LOD0",
+     "verts": 3025,
+     "tris": 4268,
+     "bindpose": 35,
+     "submeshes": 1,
+     "textures": [
+      "<missing>"
+     ]
+    },
+    {
+     "name": "Mod_Npc_Zombie_9_LOD0",
+     "bones": 35,
+     "materials": 1,
+     "mesh": "Mod_Npc_Zombie_9_LOD0",
+     "verts": 3025,
+     "tris": 4268,
+     "bindpose": 35,
+     "submeshes": 1,
+     "textures": [
+      "<missing>"
+     ]
+    }
+   ],
+   "meshOk": true,
+   "texturesOk": false
+  }
+ },
+ "note": "scene/snugcprefab/npc 下 26 个 prefab 探测结果；npc_program/ 本地为空（84 个 prefab 未拷）"
+}

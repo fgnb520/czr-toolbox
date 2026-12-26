@@ -1,0 +1,1000 @@
+{
+  "1": [
+    {
+      "skin": "原皮",
+      "models": [],
+      "missing": []
+    }
+  ],
+  "2": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_alice_hair_1",
+        "g_character_alice_head_1",
+        "g_character_alice_suit_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "丝缕哀歌",
+      "models": [
+        "g_character_alice_suit_9",
+        "g_character_alice_hair_9",
+        "g_character_alice_head_9"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "冰公主",
+      "models": [
+        "g_character_alice_suit_20",
+        "g_character_alice_hair_20",
+        "g_character_alice_head_20"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "甜梦派对",
+      "models": [
+        "g_character_alice_suit_22",
+        "g_character_alice_hair_22",
+        "g_character_alice_head_22"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "耀眼的你",
+      "models": [
+        "g_character_alice_suit_24_low",
+        "g_character_alice_hair_24_low",
+        "g_character_alice_head_24"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "林黛玉",
+      "models": [
+        "g_character_alice_suit_26",
+        "g_character_alice_hair_26",
+        "g_character_alice_head_26"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "企鹅嘟嘟",
+      "models": [
+        "g_character_alice_suit_32",
+        "g_character_alice_hair_32",
+        "g_character_alice_head_32"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "梨花诗",
+      "models": [
+        "g_character_alice_suit_27",
+        "g_character_alice_hair_27",
+        "g_character_alice_head_1"
+      ],
+      "missing": []
+    }
+  ],
+  "3": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_scott_hair_1_1",
+        "g_character_scott_head_1",
+        "g_character_scott_suit_1_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "卡皮巴拉",
+      "models": [
+        "g_character_scott_suit_7",
+        "g_character_scott_cap_7_low",
+        "g_character_scott_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "荒野落日",
+      "models": [
+        "g_character_scott_suit_1_2",
+        "g_character_scott_hair_1_1",
+        "g_character_scott_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "罗宾汉",
+      "models": [
+        "g_character_scott_suit_1_3",
+        "g_character_scott_hair_1_1",
+        "g_character_scott_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "赤炼将军",
+      "models": [
+        "g_character_scott_bp_suit_2",
+        "g_character_scott_hair_1_1",
+        "g_character_scott_bp_head_2"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "青云逸歌",
+      "models": [
+        "g_character_scott_suit_8",
+        "g_character_scott_hair_8",
+        "g_character_scott_head_8"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "搬开山",
+      "models": [
+        "g_character_scott_suit_16",
+        "g_character_scott_hair_16_low",
+        "g_character_scott_head_16_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "渡鸦公爵",
+      "models": [
+        "g_character_scott_suit_17",
+        "g_character_scott_hair_17_1",
+        "g_character_scott_head_17_thin"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "磨砺成锋",
+      "models": [
+        "g_character_scott_suit_18_low",
+        "g_character_scott_hair_18",
+        "g_character_scott_head_18"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "狡",
+      "models": [
+        "g_character_scott_suit_20",
+        "g_character_scott_hair_20",
+        "g_character_scott_head_20"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "清风入袖",
+      "models": [
+        "g_character_scott_suit_22",
+        "g_character_scott_hair_22",
+        "g_character_scott_head_22"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "鬼王",
+      "models": [
+        "g_character_scott_suit_21",
+        "g_character_scott_hair_21_1",
+        "g_character_scott_head_21"
+      ],
+      "missing": []
+    }
+  ],
+  "4": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_daoshi_hair_1",
+        "g_character_daoshi_head_1",
+        "g_character_daoshi_suit_1",
+        "g_character_daoshi_bag_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "灵昭鹿鸣",
+      "models": [
+        "g_character_daoshi_suit_18",
+        "g_character_daoshi_hair_18",
+        "g_character_daoshi_head_18_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "S4赛季魔盒阿念皮肤",
+      "models": [
+        "g_character_daoshi_bp_suit_4",
+        "g_character_daoshi_bp_hair_4",
+        "g_character_daoshi_bp_head_4_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "迷途僵宝",
+      "models": [
+        "g_character_daoshi_suit_9",
+        "g_character_daoshi_hair_9",
+        "g_character_daoshi_head_9_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "庆宴绮愿",
+      "models": [
+        "g_character_daoshi_suit_10",
+        "g_character_daoshi_hair_10",
+        "g_character_daoshi_head_10"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "寻星记",
+      "models": [
+        "g_character_daoshi_suit_11",
+        "g_character_daoshi_hair_11",
+        "g_character_daoshi_head_11"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "橙留香",
+      "models": [
+        "g_character_daoshi_suit_13",
+        "g_character_daoshi_hair_13",
+        "g_character_daoshi_head_13"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "蛙里奥",
+      "models": [
+        "g_character_daoshi_suit_12",
+        "g_character_daoshi_hair_12_1_low",
+        "g_character_daoshi_head_12_low"
+      ],
+      "missing": []
+    }
+  ],
+  "5": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_xiaoyao_hair_1",
+        "g_character_xiaoyao_head_1",
+        "g_character_xiaoyao_suit_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "碧落",
+      "models": [
+        "g_character_xiaoyao_suit_6",
+        "g_character_xiaoyao_hair_1",
+        "g_character_xiaoyao_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "泽引山海",
+      "models": [
+        "g_character_xiaoyao_suit_18",
+        "g_character_xiaoyao_hair_18",
+        "g_character_xiaoyao_head_18"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "紫气",
+      "models": [
+        "g_character_xiaoyao_suit_5",
+        "g_character_xiaoyao_hair_1",
+        "g_character_xiaoyao_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "莲华渡",
+      "models": [
+        "g_character_xiaoyao_suit_7",
+        "g_character_xiaoyao_hair_7",
+        "g_character_xiaoyao_head_7"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "万迭云华",
+      "models": [
+        "g_character_xiaoyao_suit_8",
+        "g_character_xiaoyao_hair_8",
+        "g_character_xiaoyao_head_8"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "哪吒",
+      "models": [
+        "g_character_xiaoyao_suit_12_2",
+        "g_character_xiaoyao_hair_1",
+        "g_character_xiaoyao_head_12"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "绣春逍影",
+      "models": [
+        "g_character_xiaoyao_suit_bp_5",
+        "g_character_xiaoyao_hair_bp_5",
+        "g_character_xiaoyao_head_bp_5"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "剑仙",
+      "models": [
+        "g_character_xiaoyao_suit_9",
+        "g_character_xiaoyao_hair_9",
+        "g_character_xiaoyao_head_9"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "菠萝吹雪",
+      "models": [
+        "g_character_xiaoyao_suit_11",
+        "g_character_xiaoyao_hair_11",
+        "g_character_xiaoyao_head_11"
+      ],
+      "missing": []
+    }
+  ],
+  "6": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_augur_hair_1",
+        "g_character_augur_head_1_low",
+        "g_character_augur_suit_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "铃兰花",
+      "models": [
+        "g_character_augur_suit_1_2",
+        "g_character_augur_hair_1",
+        "g_character_augur_head_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "圣光之谕",
+      "models": [
+        "g_character_augur_suit_19_2",
+        "g_character_augur_hair_19",
+        "g_character_augur_head_19"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "白光莹",
+      "models": [
+        "g_character_augur_suit_20_low",
+        "g_character_augur_hair_20_low",
+        "g_character_augur_head_20_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "仙锋小姐",
+      "models": [
+        "g_character_augur_suit_10",
+        "g_character_augur_hair_10",
+        "g_character_augur_head_10"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "沧海之遗",
+      "models": [
+        "g_character_augur_suit_human_8_2",
+        "g_character_augur_hair_human_8_2",
+        "g_character_augur_head_human_8_2"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "海月息潮",
+      "models": [
+        "g_character_augur_suit_8",
+        "g_character_augur_hair_8",
+        "g_character_augur_head_8"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "碧月砂歌",
+      "models": [
+        "g_character_augur_suit_14",
+        "g_character_augur_hair_14",
+        "g_character_augur_head_14"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "杜宾突击",
+      "models": [
+        "g_character_augur_suit_12",
+        "g_character_augur_hair_12",
+        "g_character_augur_head_12"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "雪莉杨",
+      "models": [
+        "g_character_augur_suit_21",
+        "g_character_augur_hair_21",
+        "g_character_augur_head_21"
+      ],
+      "missing": []
+    }
+  ],
+  "7": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_wunv_hair_1",
+        "g_character_wunv_head_1",
+        "g_character_wunv_suit_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "素影瑶光",
+      "models": [
+        "g_character_wunv_suit_8",
+        "g_character_wunv_hair_8",
+        "g_character_wunv_head_8"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "琢玉怀乡",
+      "models": [
+        "g_character_wunv_suit_10",
+        "g_character_wunv_hair_1",
+        "g_character_wunv_head_10"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "九尾",
+      "models": [
+        "g_character_wunv_suit_11",
+        "g_character_wunv_hair_11",
+        "g_character_wunv_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "上官子怡",
+      "models": [
+        "g_character_wunv_suit_13",
+        "g_character_wunv_hair_1",
+        "g_character_wunv_head_13"
+      ],
+      "missing": []
+    }
+  ],
+  "8": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_doll_hair_1",
+        "g_character_doll_head_1",
+        "g_character_doll_suit_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "樱桃果酱",
+      "models": [
+        "g_character_doll_suit_1_4",
+        "g_character_doll_hair_1",
+        "g_character_doll_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "情公主",
+      "models": [
+        "g_character_doll_suit_20",
+        "g_character_doll_hair_20",
+        "g_character_doll_head_20"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "除妖小师妹",
+      "models": [
+        "g_character_doll_suit_7",
+        "g_character_doll_hair_7",
+        "g_character_doll_head_7"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "瑶台梦",
+      "models": [
+        "g_character_doll_suit_8",
+        "g_character_doll_hair_8",
+        "g_character_doll_head_8"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "雪羽",
+      "models": [
+        "g_character_doll_suit_9",
+        "g_character_doll_hair_9",
+        "g_character_doll_head_9"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "莓果陷阱",
+      "models": [
+        "g_character_doll_bp_suit_6",
+        "g_character_doll_bp_hair_6",
+        "g_character_doll_head_6"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "凤归澜",
+      "models": [
+        "g_character_doll_suit_12",
+        "g_character_doll_hair_12",
+        "g_character_doll_head_12"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "丹青若梦",
+      "models": [
+        "g_character_doll_suit_13",
+        "g_character_doll_hair_13",
+        "g_character_doll_head_13"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "莎莉",
+      "models": [
+        "g_character_doll_suit_15",
+        "g_character_doll_hair_15",
+        "g_character_doll_head_15"
+      ],
+      "missing": []
+    }
+  ],
+  "9": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_alpha_hair_1",
+        "g_character_alpha_head_1_low",
+        "g_character_alpha_suit_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "夜绯",
+      "models": [
+        "g_character_alpha_suit_1_2",
+        "g_character_alpha_hair_1",
+        "g_character_alpha_head_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "绒绒对决",
+      "models": [
+        "g_character_alpha_suit_7",
+        "g_character_alpha_hair_1",
+        "g_character_alpha_head_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "星渊法则",
+      "models": [
+        "g_character_alpha_suit_9",
+        "g_character_alpha_hair_9",
+        "g_character_alpha_head_9"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "胡八一",
+      "models": [
+        "g_character_alpha_suit_10",
+        "g_character_alpha_hair_1",
+        "g_character_alpha_head_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "布朗熊",
+      "models": [
+        "g_character_alpha_suit_12",
+        "g_character_alpha_hair_1",
+        "g_character_alpha_head_1_low"
+      ],
+      "missing": []
+    }
+  ],
+  "10": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_phantom_hair_1",
+        "g_character_phantom_head_1",
+        "g_character_phantom_suit_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "高泰明",
+      "models": [
+        "g_character_phantom_suit_12",
+        "g_character_phantom_hair_12",
+        "g_character_phantom_head_12"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "梵卓之礼",
+      "models": [
+        "g_character_phantom_suit_8",
+        "g_character_phantom_hair_8",
+        "g_character_phantom_head_8"
+      ],
+      "missing": []
+    }
+  ],
+  "11": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_lea_hair_1_low",
+        "g_character_lea_head_1_low",
+        "g_character_lea_suit_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "千夜星谕",
+      "models": [
+        "g_character_lea_suit_3_low",
+        "g_character_lea_hair_1_low",
+        "g_character_lea_head_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "春之声",
+      "models": [
+        "g_character_lea_suit_5",
+        "g_character_lea_hair_5",
+        "g_character_lea_head_5"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "瑰宴曳影",
+      "models": [
+        "g_character_lea_suit_17_low",
+        "g_character_lea_hair_17_low",
+        "g_character_lea_head_17_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "扈江离",
+      "models": [
+        "g_character_lea_suit_11",
+        "g_character_lea_hair_11",
+        "g_character_lea_head_11"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "精绝女王",
+      "models": [
+        "g_character_lea_suit_14",
+        "g_character_lea_hair_14",
+        "g_character_lea_head_14"
+      ],
+      "missing": []
+    }
+  ],
+  "12": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_cutie_hair_1_1",
+        "g_character_cutie_head_1_low",
+        "g_character_cutie_suit_1_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "绛云",
+      "models": [
+        "g_character_cutie_suit_1_5",
+        "g_character_cutie_hair_1_5",
+        "g_character_cutie_head_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "燕燕于飞",
+      "models": [
+        "g_character_cutie_suit_9_low",
+        "g_character_cutie_hair_9_low",
+        "g_character_cutie_head_9_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "童话息语",
+      "models": [
+        "g_character_cutie_suit_11",
+        "g_character_cutie_hair_11",
+        "g_character_cutie_head_11_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "灵公主",
+      "models": [
+        "g_character_cutie_suit_13_low",
+        "g_character_cutie_hair_13_low",
+        "g_character_cutie_head_13_low"
+      ],
+      "missing": []
+    }
+  ],
+  "13": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_long_hair_1",
+        "g_character_long_head_1",
+        "g_character_long_suit_1_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "织锦云程",
+      "models": [
+        "g_character_long_suit_7",
+        "g_character_long_hair_7",
+        "g_character_long_head_7"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "赤鳞纪",
+      "models": [
+        "g_character_long_suit_8",
+        "g_character_long_hair_8",
+        "g_character_long_head_8"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "小龙女",
+      "models": [
+        "g_character_long_suit_10",
+        "g_character_long_hair_10",
+        "g_character_long_head_10"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "青岚",
+      "models": [
+        "g_character_long_suit_1_2",
+        "g_character_long_hair_1",
+        "g_character_long_head_1"
+      ],
+      "missing": []
+    }
+  ],
+  "14": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_actor_hair_1",
+        "g_character_actor_head_1",
+        "g_character_actor_suit_1_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "龙马",
+      "models": [
+        "g_character_actor_suit_2",
+        "g_character_actor_hair_2",
+        "g_character_actor_head_2"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "贾宝玉",
+      "models": [
+        "g_character_actor_suit_6",
+        "g_character_actor_hair_6_low",
+        "g_character_actor_head_6_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "丹红",
+      "models": [
+        "g_character_actor_suit_1_2",
+        "g_character_actor_hair_1",
+        "g_character_actor_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "云台鹗",
+      "models": [
+        "g_character_actor_suit_4_low",
+        "g_character_actor_hair_4",
+        "g_character_actor_head_4_low"
+      ],
+      "missing": []
+    }
+  ],
+  "15": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_spy_hair_1",
+        "g_character_spy_head_1",
+        "g_character_spy_suit_1_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "纯真不锈",
+      "models": [
+        "g_character_spy_suit_3_low",
+        "g_character_spy_hair_3_low",
+        "g_character_spy_head_3_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "伯爵绿",
+      "models": [
+        "g_character_spy_suit_1_2_low",
+        "g_character_spy_hair_1",
+        "g_character_spy_head_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "石楠的哀伤",
+      "models": [
+        "g_character_spy_suit_2",
+        "g_character_spy_hair_2",
+        "g_character_spy_head_2"
+      ],
+      "missing": []
+    }
+  ],
+  "16": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_assassin_hair_1",
+        "g_character_assassin_head_1",
+        "g_character_assassin_suit_1_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "霜枫照夜",
+      "models": [
+        "g_character_assassin_suit_3",
+        "g_character_assassin_hair_3",
+        "g_character_assassin_head_3"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "陈玉楼",
+      "models": [
+        "g_character_assassin_suit_2",
+        "g_character_assassin_hair_2",
+        "g_character_assassin_head_2"
+      ],
+      "missing": []
+    }
+  ],
+  "17": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_immortal_hair_1",
+        "g_character_immortal_head_1",
+        "g_character_immortal_suit_1_1"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "冷漠罗丽",
+      "models": [
+        "g_character_immortal_suit_3",
+        "g_character_immortal_hair_3",
+        "g_character_immortal_head_3"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "可妮兔",
+      "models": [
+        "g_character_immortal_suit_5",
+        "g_character_immortal_hair_1",
+        "g_character_immortal_head_1"
+      ],
+      "missing": []
+    }
+  ],
+  "18": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_frost_hair_1_low",
+        "g_character_frost_head_1_low",
+        "g_character_frost_suit_1_1_low"
+      ],
+      "missing": []
+    },
+    {
+      "skin": "永夜黑",
+      "models": [
+        "g_character_frost_suit_1_2_low",
+        "g_character_frost_hair_1_low",
+        "g_character_frost_head_1_low"
+      ],
+      "missing": []
+    }
+  ],
+  "19": [
+    {
+      "skin": "原皮",
+      "models": [
+        "g_character_eagle_hair_1_1_low",
+        "g_character_eagle_head_1_low",
+        "g_character_eagle_suit_1_1_low"
+      ],
+      "missing": []
+    }
+  ]
+}

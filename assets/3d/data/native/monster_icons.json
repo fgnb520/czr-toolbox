@@ -1,0 +1,322 @@
+{
+  "丑丑蛋": {
+    "icon": "assets/3d/data/icons_items/mon_uglyegg.png",
+    "source": "ItemIcon_Calabash_UglyEgg"
+  },
+  "二熊": {
+    "icon": "assets/3d/data/icons_items/mon_bear_melee.png",
+    "source": "ItemIcon_Calabash_Bear_Melee"
+  },
+  "假人": {
+    "icon": "assets/3d/data/icons_items/mon_dummy.png",
+    "source": "ItemIcon_Calabash_Dummy"
+  },
+  "僵尸": {
+    "icon": "assets/3d/data/icons_items/mon_jiangshi_2.png",
+    "source": "ItemIcon_Calabash_JiangShi_2"
+  },
+  "兵俑": {
+    "icon": "assets/3d/data/icons_items/mon_terracotta.png",
+    "source": "ItemIcon_Calabash_TerraCotta"
+  },
+  "凶蛋仔": {
+    "icon": "assets/3d/data/icons_items/mon_fiercechickenegg.png",
+    "source": "ItemIcon_Calabash_FierceChickenEgg"
+  },
+  "刺刺蛋": {
+    "icon": "assets/3d/data/icons_items/mon_seaurchinegg.png",
+    "source": "ItemIcon_Calabash_SeaUrchinEgg"
+  },
+  "厄狼": {
+    "icon": "assets/3d/data/icons_items/mon_wolf.png",
+    "source": "ItemIcon_Calabash_Wolf"
+  },
+  "史莱姆": {
+    "icon": "assets/3d/data/icons_items/mon_slimes.png",
+    "source": "ItemIcon_Calabash_Slimes"
+  },
+  "咚咚怪": {
+    "icon": "assets/3d/data/icons_items/mon_tong.png",
+    "source": "ItemIcon_Calabash_Tong"
+  },
+  "土拨鼠": {
+    "icon": "assets/3d/data/icons_items/mon_marmot.png",
+    "source": "ItemIcon_Calabash_Marmot"
+  },
+  "地龙": {
+    "icon": "assets/3d/data/icons_items/mon_sandworm.png",
+    "source": "ItemIcon_Calabash_Sandworm"
+  },
+  "外星猫": {
+    "icon": "assets/3d/data/icons_items/mon_alien_cat.png",
+    "source": "ItemIcon_Calabash_Alien_Cat"
+  },
+  "大熊": {
+    "icon": "assets/3d/data/icons_items/mon_bear.png",
+    "source": "ItemIcon_Calabash_Bear"
+  },
+  "大鸭子": {
+    "icon": "assets/3d/data/icons_items/mon_duck.png",
+    "source": "ItemIcon_Calabash_Duck"
+  },
+  "大鼬": {
+    "icon": "assets/3d/data/icons_items/mon_ermine_2.png",
+    "source": "ItemIcon_Calabash_Ermine_2"
+  },
+  "天王": {
+    "icon": "assets/3d/data/icons_items/mon_giant.png",
+    "source": "ItemIcon_Calabash_Giant"
+  },
+  "嫦娥": {
+    "icon": "assets/3d/data/icons_items/mon_change.png",
+    "source": "ItemIcon_Calabash_ChangE"
+  },
+  "小熊猫": {
+    "icon": "assets/3d/data/icons_items/mon_ailurus.png",
+    "source": "ItemIcon_Calabash_Ailurus"
+  },
+  "小狐狸": {
+    "icon": "assets/3d/data/icons_items/mon_fox.png",
+    "source": "ItemIcon_Calabash_Fox"
+  },
+  "小鸭子": {
+    "icon": "assets/3d/data/icons_items/mon_duck_small.png",
+    "source": "ItemIcon_Calabash_Duck_Small"
+  },
+  "少帝": {
+    "icon": "assets/3d/data/icons_items/mon_qin_boy.png",
+    "source": "ItemIcon_Calabash_Qin_Boy"
+  },
+  "巨鲶": {
+    "icon": "assets/3d/data/icons_items/mon_catfish.png",
+    "source": "ItemIcon_Calabash_Catfish"
+  },
+  "影怪": {
+    "icon": "assets/3d/data/icons_items/mon_crowman.png",
+    "source": "ItemIcon_Calabash_CrowMan"
+  },
+  "戏偶": {
+    "icon": "assets/3d/data/icons_items/mon_nuogirl.png",
+    "source": "ItemIcon_Calabash_Nuogirl"
+  },
+  "木偶": {
+    "icon": "assets/3d/data/icons_items/mon_puppet.png",
+    "source": "ItemIcon_Calabash_Puppet"
+  },
+  "海兔": {
+    "icon": "assets/3d/data/icons_items/mon_seaslug.png",
+    "source": "ItemIcon_Calabash_SeaSlug"
+  },
+  "狐妖": {
+    "icon": "assets/3d/data/icons_items/mon_foxspirit.png",
+    "source": "ItemIcon_Calabash_FoxSpirit"
+  },
+  "猫头鹰": {
+    "icon": "assets/3d/data/icons_items/mon_meowl.png",
+    "source": "ItemIcon_Calabash_Meowl"
+  },
+  "猴子": {
+    "icon": "assets/3d/data/icons_items/mon_monkey.png",
+    "source": "ItemIcon_Calabash_Monkey"
+  },
+  "玉兔": {
+    "icon": "assets/3d/data/icons_items/mon_rabbit.png",
+    "source": "ItemIcon_Calabash_Rabbit"
+  },
+  "瓦瓦猫": {
+    "icon": "assets/3d/data/icons_items/mon_cutie.png",
+    "source": "ItemIcon_Calabash_Cutie"
+  },
+  "疯狂的鸽子": {
+    "icon": "assets/3d/data/icons_items/mon_pigeon.png",
+    "source": "ItemIcon_Calabash_Pigeon"
+  },
+  "白鼬": {
+    "icon": "assets/3d/data/icons_items/mon_ermine.png",
+    "source": "ItemIcon_Calabash_Ermine"
+  },
+  "皮鼓": {
+    "icon": "assets/3d/data/icons_items/mon_drumlion.png",
+    "source": "ItemIcon_Calabash_DrumLion"
+  },
+  "真·天王": {
+    "icon": "assets/3d/data/icons_items/mon_giant_4.png",
+    "source": "ItemIcon_Calabash_Giant_4"
+  },
+  "秦帝": {
+    "icon": "assets/3d/data/icons_items/mon_qin_man.png",
+    "source": "ItemIcon_Calabash_Qin_Man"
+  },
+  "精绝王后": {
+    "icon": "assets/3d/data/icons_items/mon_femalecorpse_2.png",
+    "source": "ItemIcon_Calabash_FemaleCorpse_2"
+  },
+  "纸娃娃": {
+    "icon": "assets/3d/data/icons_items/mon_paperdoll.png",
+    "source": "ItemIcon_Calabash_PaperDoll"
+  },
+  "胖兵俑": {
+    "icon": "assets/3d/data/icons_items/mon_terracotta_fat.png",
+    "source": "ItemIcon_Calabash_TerraCotta_Fat"
+  },
+  "萨卡班甲鱼": {
+    "icon": "assets/3d/data/icons_items/mon_sacabambfish.png",
+    "source": "ItemIcon_Calabash_SacabambFish"
+  },
+  "蛇妖": {
+    "icon": "assets/3d/data/icons_items/mon_snake_man.png",
+    "source": "ItemIcon_Calabash_Snake_Man"
+  },
+  "蛤蟆": {
+    "icon": "assets/3d/data/icons_items/mon_toad.png",
+    "source": "ItemIcon_Calabash_Toad"
+  },
+  "蜘蛛": {
+    "icon": "assets/3d/data/icons_items/mon_spider.png",
+    "source": "ItemIcon_Calabash_Spider"
+  },
+  "蝎灵儿": {
+    "icon": "assets/3d/data/icons_items/mon_scorpiongirl.png",
+    "source": "ItemIcon_Calabash_ScorpionGirl"
+  },
+  "蝙蝠": {
+    "icon": "assets/3d/data/icons_items/mon_bat.png",
+    "source": "ItemIcon_Calabash_Bat"
+  },
+  "豹弹仔": {
+    "icon": "assets/3d/data/icons_items/mon_sealbomb.png",
+    "source": "ItemIcon_Calabash_SealBomb"
+  },
+  "转盘仙": {
+    "icon": "assets/3d/data/icons_items/mon_roulette.png",
+    "source": "ItemIcon_Calabash_Roulette"
+  },
+  "雪山木偶": {
+    "icon": "assets/3d/data/icons_items/mon_puppet_2.png",
+    "source": "ItemIcon_Calabash_Puppet_2"
+  },
+  "鬼新娘": {
+    "icon": "assets/3d/data/icons_items/mon_bride.png",
+    "source": "ItemIcon_Calabash_Bride"
+  },
+  "鸡蛋仔": {
+    "icon": "assets/3d/data/icons_items/mon_chickenegg.png",
+    "source": "ItemIcon_Calabash_ChickenEgg"
+  },
+  "AI假人": {
+    "icon": "assets/3d/data/icons_items/mon_dummy.png",
+    "source": "ItemIcon_Calabash_Dummy"
+  },
+  "古代兵俑": {
+    "icon": "assets/3d/data/icons_items/mon_terracotta_2.png",
+    "source": "ItemIcon_Calabash_TerraCotta_2"
+  },
+  "古代大熊": {
+    "icon": "assets/3d/data/icons_items/mon_bear_2.png",
+    "source": "ItemIcon_Calabash_Bear_2"
+  },
+  "黄皮子": {
+    "icon": "assets/3d/data/icons_items/mon_ermine_1_yellow.png",
+    "source": "ItemIcon_Calabash_Ermine_1_Yellow"
+  },
+  "梦魇鬼新娘": {
+    "icon": "assets/3d/data/icons_items/mon_bride_nm.png",
+    "source": "ItemIcon_Calabash_Bride_NM"
+  },
+  "梦魇木偶": {
+    "icon": "assets/3d/data/icons_items/mon_puppet_nm.png",
+    "source": "ItemIcon_Calabash_Puppet_NM"
+  },
+  "梦魇雪山木偶": {
+    "icon": "assets/3d/data/icons_items/mon_puppet_2_nm.png",
+    "source": "ItemIcon_Calabash_Puppet_2_NM"
+  },
+  "梦魇影怪": {
+    "icon": "assets/3d/data/icons_items/mon_crowman_nm.png",
+    "source": "ItemIcon_Calabash_CrowMan_NM"
+  },
+  "远古巨鲶": {
+    "icon": "assets/3d/data/icons_items/mon_catfish.png",
+    "source": "ItemIcon_Calabash_Catfish"
+  },
+  "梦魇蜘蛛": {
+    "icon": "assets/3d/data/icons_items/mon_spider_nm.png",
+    "source": "ItemIcon_Calabash_Spider_NM"
+  },
+  "万圣节假人": {
+    "icon": "assets/3d/data/icons_items/mon_dummy_hw.png",
+    "source": "ItemIcon_Calabash_Dummy_HW"
+  },
+  "现代二熊": {
+    "icon": "assets/3d/data/icons_items/mon_bear_melee_2.png",
+    "source": "ItemIcon_Calabash_Bear_Melee_2"
+  },
+  "现代胖兵俑": {
+    "icon": "assets/3d/data/icons_items/mon_terracotta_fat_2.png",
+    "source": "ItemIcon_Calabash_TerraCotta_Fat_2"
+  },
+  "万岁": {
+    "icon": "assets/3d/data/icons_items/mon_qin_man.png",
+    "source": "ItemIcon_Calabash_Qin_Man"
+  },
+  "梨园僵尸": {
+    "icon": "assets/3d/data/icons_items/mon_jiangshi_ly_1.png",
+    "source": "ItemIcon_Calabash_JiangShi_LY_1"
+  },
+  "南瓜大盗": {
+    "icon": "assets/3d/data/icons_items/mon_marmot_halloween.png",
+    "source": "ItemIcon_Calabash_Marmot_Halloween"
+  },
+  "人偶": {
+    "icon": "assets/3d/data/icons_items/mon_marionette_ly_1.png",
+    "source": "ItemIcon_Calabash_Marionette_LY_1"
+  },
+  "梨园纸娃娃": {
+    "icon": "assets/3d/data/icons_items/mon_paperdoll_ly_1.png",
+    "source": "ItemIcon_Calabash_PaperDoll_LY_1"
+  },
+  "梨园戏偶": {
+    "icon": "assets/3d/data/icons_items/mon_nuogirl_ly_1.png",
+    "source": "ItemIcon_Calabash_NuoGirl_LY_1"
+  },
+  "梨园武生僵尸": {
+    "icon": "assets/3d/data/icons_items/mon_jiangshi_ly_2.png",
+    "source": "ItemIcon_Calabash_JiangShi_LY_2"
+  },
+  "木乃伊兵俑": {
+    "icon": "assets/3d/data/icons_items/mon_terracotta_3.png",
+    "source": "ItemIcon_Calabash_TerraCotta_3"
+  },
+  "木乃伊二熊": {
+    "icon": "assets/3d/data/icons_items/mon_bear_4.png",
+    "source": "ItemIcon_Calabash_Bear_4"
+  },
+  "骑士胖兵俑": {
+    "icon": "assets/3d/data/icons_items/mon_terracotta_fat_3.png",
+    "source": "ItemIcon_Calabash_TerraCotta_Fat_3"
+  },
+  "骑士大熊": {
+    "icon": "assets/3d/data/icons_items/mon_bear_3.png",
+    "source": "ItemIcon_Calabash_Bear_3"
+  },
+  "陶偶": {
+    "icon": "assets/3d/data/icons_items/mon_marionette_3.png",
+    "source": "ItemIcon_Calabash_Marionette_3"
+  },
+  "洋娃娃": {
+    "icon": "assets/3d/data/icons_items/mon_paperdoll_3_1.png",
+    "source": "ItemIcon_Calabash_PaperDoll_3_1"
+  },
+  "财神土拨鼠": {
+    "icon": "assets/3d/data/icons_items/mon_marmot_god.png",
+    "source": "ItemIcon_Calabash_Marmot_God"
+  },
+  "梦魇地龙": {
+    "icon": "assets/3d/data/icons_items/mon_sandworm_nm.png",
+    "source": "ItemIcon_Calabash_Sandworm_NM"
+  },
+  "梦魇蛤蟆": {
+    "icon": "assets/3d/data/icons_items/mon_toad_nm.png",
+    "source": "ItemIcon_Calabash_Toad_NM"
+  }
+}

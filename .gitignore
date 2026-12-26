@@ -1,0 +1,44 @@
+# 构建产物
+build/
+admin-android/build/
+*.apk
+*.log
+__pycache__/
+node_modules/
+web/node_modules/
+
+# 体积巨大的游戏资源（本地保留，不入库）
+reference/
+tools/wem_media/
+assets/3d/data/models/
+assets/3d/data/world.js
+assets/3d/data/surface.jpg
+assets/3d/data/floor80006.png
+assets/3d/data/avatarPose.js
+assets/3d/data/5524527323743.js
+assets/3d/data/motions.js
+assets/3d/data/sounds.js
+work_all_clips.json
+tools/data/work_all_clips.json
+
+# 机密（绝不入库）
+czr.ks
+*.ks
+admin-android/token.local
+/tmp/gh_token.txt
+*.jks
+
+# 模型二进制包构建产物（体积巨大，本地生成不入库）
+assets/3d/data/native/model_pack.bin
+
+# 音效二进制包构建产物（由 tools/build_sound_pack.mjs 生成，index 入库）
+assets/3d/data/native/sounds_pack.bin
+
+# 全量音频精选 OGG 包（二进制不入库，index/json 入库；由 tools/build_sound_full.py 生成）
+assets/3d/data/native/sounds_full/*.ogg
+
+# 四队地图场景包（本地提取，体积大不入库；打包 APK 时由 build_apk.sh 的 zip -r assets 自动打进 assets/3d/data/maps/）
+assets/3d/data/maps/map_qinling.js
+assets/3d/data/maps/map_yunnan.js
+assets/3d/data/maps/map_qinling_rooms.js
+assets/3d/data/maps/map_yunnan_rooms.js

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25",
+  "badge": "赞赏榜",
+  "title": "感谢每一份支持",
+  "note": "感谢各位赞助人的支持与鼓励！",
+  "disclaimer": "本榜为「浮光超自然工具箱」的赞赏名单：所有赞助均为自愿、无偿的鼓励与支持，非购买、非付费服务，不提供任何游戏内特权或作弊功能；未成年人请在监护人同意后再支持。感谢每一份心意 💛",
+  "coinPerYuan": 1000000,
+  "list": [
+    { "id": "怨策", "amount": 5.2 },
+    { "id": "矜宋", "amount": 1.52 }
+  ],
+  "codes": [
+    { "code": "FUguang-5r", "amount": 5.2, "label": "5.2r 赞赏回礼" },
+    { "code": "FUguang-pipa", "item": "琵琶", "label": "琵琶道具" },
+    { "code": "FUguang-pack", "type": "pack", "label": "自选礼包", "items": ["桃木剑", "长鞭", "琵琶"] },
+    { "code": "FUguang-combo", "amount": 1, "item": "桃木剑", "label": "1r + 桃木剑" }
+  ]
+}

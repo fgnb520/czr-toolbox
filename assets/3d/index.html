@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' file: data: blob:; connect-src 'self' file: data: blob: https://czr.local; media-src https: http: data: blob:; object-src 'none'; style-src 'self' file: 'unsafe-inline'; base-uri 'none'"
+    />
+    <title>浮光超自然工具箱 · 回放复盘</title>
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="loadout.css" />
+    <link rel="stylesheet" href="ui/native.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 40 40">
+          <path d="M32 28a15 15 0 1 1 1-14M25 13h9V4" fill="none" stroke="currentColor" stroke-width="3" />
+          <path fill="currentColor" d="M16 11l13 9-13 9z" /></svg
+        >遗迹回放
+      </div>
+      <span class="offline">本地离线</span>
+      <select id="game" aria-label="选择录像"></select>
+      <div class="fill"></div>
+      <select id="lighting" aria-label="场景光照" title="场景光照为重建效果，可切换提亮查看暗部">
+        <option value="scene">实景光照</option>
+        <option value="night">夜间光照</option>
+        <option value="clear">复盘提亮</option>
+      </select>
+      <button id="immersive" title="收起面板与标识，按 H 恢复">沉浸模式</button>
+      <button id="analysis">分析</button><button id="styleBtn">设置</button><button id="stats">战局统计</button><button id="help">使用说明</button>
+    </header>
+    <main>
+      <section id="view">
+        <canvas id="scene"></canvas>
+        <div class="lens" aria-hidden="true"></div>
+        <canvas id="map"></canvas><canvas id="overlay"></canvas>
+        <div id="hud">
+          <div id="place"></div>
+          <div id="coords"></div>
+        </div>
+        <div id="modes">
+          <span id="modeDrag" title="拖动调整位置（双击复位）">⠿</span><button id="camToggle" title="切换第一/第三人称（F / V）">视角：第三人称</button
+          ><button id="lockBtn" title="视角锁定（严格跟随录像朝向）">🔒 视角</button
+          ><button data-mode="free">自由</button
+          ><button data-mode="map">战术地图</button>
+        </div>
+        <div id="layer">
+          <button data-layer="-1">跟随</button><button data-layer="0">地表</button
+          ><button data-layer="1">遗迹</button>
+        </div>
+        <div id="mapFilters"></div>
+        <div id="joy" aria-label="移动轮盘" hidden><div id="joyKnob"></div></div>
+        <div id="freePad" aria-label="自由视角移动">
+          <button data-free="up">升</button>
+          <div class="fprow"><button data-free="left">左</button><button data-free="forward">前</button><button data-free="right">右</button></div>
+          <div class="fprow"><button data-free="down">降</button><button data-free="back">后</button></div>
+        </div>
+        <div id="guardToast" hidden></div>
+        <div id="bulletTime" hidden><b>⏱ 子弹时间</b><span id="btInfo"></span><button id="btExit">退出</button></div>
+        <div id="status"></div>
+        <div id="subject">
+          <b id="person"></b><span id="vital"></span>
+          <div id="bars"><i></i><i></i></div>
+        </div>
+        <div id="feed"></div>
+        <div id="inventory"></div>
+        <div id="skillbar"></div>
+        <div id="skillToast" hidden></div>
+        <div id="replaytime"></div>
+        <div id="costume"></div>
+        <div id="notice">正在读取本地录像…</div>
+        <button id="reset">重置视角</button><button id="labelBtn">标识：开</button><button id="exitImmersive">退出观察</button>
+      </section>
+      <aside>
+        <nav>
+          <button data-tab="people">玩家</button><button data-tab="log">事件</button
+          ><button data-tab="analysis">分析</button><button data-tab="chat">聊天</button>
+        </nav>
+        <div id="side"></div>
+      </aside>
+    </main>
+    <footer>
+      <div id="ribbon">
+        <div id="desc">当前玩家</div>
+        <div class="fill"></div>
+        <span class="legend"><i></i>造成伤害 <i></i>受到伤害 <i></i>进出遗迹</span
+        ><button id="events">交手回看</button>
+      </div>
+      <div id="track">
+        <canvas id="ticks"></canvas
+        ><input type="range" id="seek" min="0" value="0" step="1" aria-label="时间轴" />
+        <div id="tip"></div>
+      </div>
+      <div id="buttons">
+        <button id="play" aria-label="播放或暂停" title="空格">▶</button
+        ><button id="back" title="后退 5 秒">−5s</button><button id="forward" title="前进 5 秒">+5s</button>
+        <button id="stepBack" title="后退 0.1 秒（,）">⏪</button><button id="stepFwd" title="前进 0.1 秒（.）">⏩</button>
+        <strong id="clock"></strong><span id="end"></span>
+        <div id="speedWrap">
+          <select id="speed" aria-label="播放速度">
+            <option>0.05×</option>
+            <option>0.1×</option>
+            <option>0.25×</option>
+            <option>0.5×</option>
+            <option selected>1×</option>
+            <option>1.5×</option>
+            <option>2×</option>
+            <option>4×</option>
+            <option>8×</option>
+            <option>16×</option>
+          </select>
+          <button id="speedBtn" type="button" aria-label="播放速度">速度1×</button>
+          <div id="speedPop" hidden></div>
+        </div>
+        <div class="fill"></div>
+        <button id="prev">上次交手</button><button id="next">下次交手</button>
+        <button id="displayBtn" title="显示开关（一步开关各类显示）">显示</button><button id="loop" title="循环播放（L）">↻ 循环</button>
+        <button id="names" class="active">标识</button><button id="sound" title="语音与游戏音效开关">🔇 声音</button><button id="shot" title="保存当前画面（P）">📷</button><button id="wide">收起列表</button>
+        <button id="full" title="全屏（Shift+F）">⛶</button>
+      </div>
+    </footer>
+    <div id="displayPop" hidden></div>
+    <div id="loadOverlay" hidden><div class="ld-spin"></div><div class="ld-txt" id="loadTxt">加载录像中…</div></div>
+    <div id="sideDock" hidden><button id="sideDockToggle" type="button" title="侧边栏：点开/收起">≡</button><div id="sideDockBody"></div></div>
+    <dialog id="panel">
+      <form method="dialog"><button aria-label="关闭">✕</button></form>
+      <article id="page"></article>
+    </dialog>
+    <script src="three.min.js"></script>
+    <script src="data/index.js"></script>
+    <script src="data/world.js"></script>
+    <script src="render.js"></script>
+    <script src="environment.js"></script>
+    <script src="data/wardrobe.js"></script>
+    <script src="data/motions.js"></script>
+    <script src="data/unityPose.js"></script>
+    <script src="data/avatarPose.js"></script>
+    <script src="data/icons.js"></script>
+    <script src="data/skills.js"></script>
+    <script src="data/sounds.js"></script>
+    <script src="animation.js"></script>
+    <script src="character.js"></script>
+    <script src="hand.js"></script>
+    <script src="loadout.js"></script>
+    <script src="skills.js"></script>
+    <script src="player.js"></script>
+    <script src="rcd.js"></script>
+    <script src="item_names.js"></script>
+    <script src="record.js"></script>
+    <script src="audio.js"></script>
+    <script src="data/weapon_cd.js"></script>
+    <script src="analysis.js"></script>
+  </body>
+</html>

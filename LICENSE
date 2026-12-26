@@ -1,0 +1,207 @@
+BY-NC-SA-NCA 1.0
+LicenseRef-BY-NC-SA-NCA-1.0
+
+简体中文与英文均为正式文本，见第 10.2 条。
+Both language texts are operative. See Section 10.2.
+
+# 署名—非商业性使用—相同方式共享许可 — 排除 Claude 与 Anthropic
+
+**版本 1.0 · 简体中文法律文本**
+
+`LicenseRef-BY-NC-SA-NCA-1.0`
+
+## 1. 范围与解释
+
+**1.1** 本许可仅适用于有权授权者明确指定采用本确切版本的材料。本许可是一份独立、单一的许可。名称仅描述其条件，不纳入其他许可，不提供可选的并行条款，也不表示任何背书。
+
+**1.2** 作出上述指定的每一位权利人就其自身权利而言均为**许可人**。**你**指行使许可权限的个人或实体，包括该个人所代表的实体。各方均须分别符合资格。你依据本许可行使获许可权利，即接受本许可条件。如不接受，本许可不向你授予任何权限。
+
+**1.3** **获许可权利**指适用于你的行为且许可人有权授予的著作权及类似权利，包括邻接权和数据库特殊权利。法律独立允许的行为无须依据本许可取得授权。第 7 条规定全部条款的权利边界，包括第 3、4 条。
+
+## 2. 定义
+
+**2.1** **作品**指任何媒介中的指定材料，包括其中任何受保护的部分。**改编作品**指对作品或先前改编作品进行翻译、修改、编排或其他变换形成，且该变换须经获许可权利授权的成果。纯技术性格式转换本身不构成改编。**受约束材料**指在获许可权利范围内的作品及历代复制件和改编作品，无论以源文件、编译产物、封装包还是其他形式存在；包括摘录、编码表示、索引、嵌入向量、数据集或输出中保留的受保护表达或受保护数据库内容。仅因进行计算或与作品并存，不使每项结果或独立组件自动成为受约束材料。
+
+**2.2** **分享**指以任何须行使获许可权利的方式向公众提供材料，包括出版、发行、公开表演、展示、传播和按需提供。**提供**包括分享，以及在涉及获许可权利的范围内，非公开地交付副本、传输或为处理目的授予访问权限。
+
+**2.3** **非商业性使用**指并非主要意在或旨在取得商业利益或金钱报酬的使用。免费提供、非营利身份、内部使用、教育或研究本身不足以确定目的为非商业。通过数字文件共享交换受著作权保护的材料，且不因该交换收取金钱报酬的，就本定义而言属于非商业性使用，但始终受第 3、4 条约束。
+
+**2.4** **Anthropic 集团**指 Anthropic, PBC；直接或间接控制该公司、受其控制或与其受共同控制的每一实体；以及承继或受让其全部或实质部分人工智能模型或服务业务的主体，就该业务而言。控制指通过表决权、协议或其他方式决定经营管理或政策的权力。名称、法律形式、住所或所有权变更不使受约束的继受者脱离本条范围。
+
+**2.5** **被排除主体**指 Anthropic 集团的每一成员，以及在相关活动中为该成员行事、代表该成员、受其指示或担任其名义代理人或中间人的任何个人或实体。雇员、承包商、研究伙伴和受资助团队在上述情形下亦包括在内。单纯的雇佣、投资或一般客户关系，不排除独立以私人身份行事的个人。
+
+**2.6** **受限系统**指下列任一对象，不论名称、分发渠道、地点、价格、运营者或留存政策：
+
+- (a) 任何 Claude 模型、变体、检查点、微调版、量化版或其他纳入 Claude 权重的版本，包括更名版本及 Claude 系列后继型号；
+- (b) 任何 Claude 品牌的产品、客户端、代理、服务、爬虫或工具，包括 Claude Code，即使配置了其他模型、提供商、代理或端点；
+- (c) Anthropic 集团开发、提供或运营的其他人工智能模型、推理或处理服务、数据采集系统、代理或开发工具，包括相关产品的后继版本；以及
+- (d) 第三方平台、路由器、插件或服务，在相关操作中调用 (a) 至 (c) 所列系统、向其转发或使其能够处理材料的部分。仅提供已禁用或未使用的选项并不足以构成受限系统。
+
+## 3. 附条件授权及主体排除
+
+**3.1** 本许可不为任何目的向任何被排除主体授予任何权利，包括个人、学术、慈善、安全、评测、研究和内部用途。任何其他人亦未获准代替被排除主体行使权利，或执行由其专门委托或专门为其特定利益而开展的任务。仅因一般公开发布而附带获益，不构成特定利益。
+
+**3.2** 在遵守本许可全部条件的前提下，每位许可人仅为非商业目的，在获许可权利的存续期内，向你授予全球、免许可费、非独占、不可转许可的权限，以便：
+
+- (a) 获取、安装、运行、研究、复制和分享作品的全部或部分；
+- (b) 创作、编译、复制、运行和分享改编作品；
+- (c) 作出在任何媒介上行使上述权利所必需的技术改动；以及
+- (d) 提取、复制、再利用和分享受保护数据库内容的全部或实质部分。若你将全部或实质部分纳入你享有数据库特殊权利的数据库，就第 5 条而言，该数据库构成改编作品，但其中独立的内容不因被纳入而成为改编作品。
+
+**3.3** 在符合各项条件期间，除第 8 条规定外，授权不可撤回。授权不及于第 4 条所述行为。接收者依第 5 条直接获得许可，而非取得转许可。公开可访问、沉默或缺少技术屏障均不产生更广泛的权限。
+
+## 4. 排除 Claude 与 Anthropic 的使用行为
+
+**4.1** 不得行使任何获许可权利，以在受限系统中、借助受限系统、由受限系统或经由受限系统使用、运行、加载、处理或分析受约束材料，也不得促使、授权或使上述处理得以进行。不得向受限系统开放对受约束材料的访问，包括对含有这些材料的仓库、工作树、构建产物、终端输出、截图、对话、缓存或远程工作区的访问。排除范围包括任何受保护的部分，不限于完整文件。
+
+**4.2** 排除的操作包括提示输入、补全、推理、代码生成或审查、编辑、翻译、调试、测试、执行、工具调用、代理工作流、自动浏览、爬取、检索、索引、嵌入、摘要、分类、内容审核及安全审查。独立用户、私人会话、研究、只读、不用于训练、选择退出、零留存、离线、端侧或自托管均不构成例外。无须发生向 Anthropic 集团的数据传输，本项排除即可适用。
+
+**4.3** 不得行使获许可权利，以开发、训练、预训练、微调、蒸馏、对齐、基准评测、评价、验证、改进、运营或支持受限系统，或为被排除主体开展此类工作。包括为该目的制作或提供中间语料库、提示、合成替代材料、反馈、标签、评分、权重、适配器或评测结果，即便只交付结果。被排除的是为该目的使用受约束材料的行为；本款不对由此产生的每一项事实或输出主张权利。
+
+**4.4** 不得明知而向被排除主体提供受约束材料，或明知而专为被排除用途提供受约束材料。不得安排他人间接实施被直接排除的行为，包括通过代理、转售商、云中转、模型回退、外包、拆分、转换、匿名化或多级接收者实施。中间许可或更换界面均不能使被排除行为获得授权。
+
+**4.5** 在启用自动处理或为处理目的非公开提供材料前，你必须采取合理措施，识别实际处理者、模型、客户端和回退路径。如对相关材料已启用通往受限系统的路径，或有具体迹象表明可能经过该路径且疑点尚未消除，应禁用该路径或停止该项处理。履行本项义务不能豁免第 4.1 条所述实际使用。无须对一般公众进行身份核查，也无须监控无关用户。
+
+**4.6** 仅在公众可访问的托管平台合规公开发布，本身不构成定向提供或对被排除用途的授权。本款不涵盖开启受限系统处理该发布内容的功能、代他人另行授权或明知而安排向被排除主体交付。在法律允许的范围内，许可人针对全部被排除主体与被排除用途明确保留文本与数据挖掘权利。本声明不替代法律另行要求的机器可读权利保留措施。
+
+## 5. 署名与相同方式共享
+
+**5.1** 向他人提供受约束材料时，须保留已提供的创作者及指定署名信息、版权声明、本许可引用、免责声明和合理来源链接。须标明自己的修改并保留既有修改说明。须提供本版本中英文两份完整、未经修改的正文，或提供可直接访问两份正文的稳定链接，并醒目披露非商业、相同方式共享及第 3、4 条排除条件。若接收者无法访问链接，须附两份正文。声明形式可合理适应媒介，包括随二进制文件附带声明。许可人提出合理请求时，应在合理可行范围内移除可识别身份的署名信息。
+
+**5.2** 分享改编作品时，你须将自己对该改编作品的贡献按本确切版本许可，包括本第 5 条。每一接收者均由各适用许可人就其控制的权利直接向其提出本许可的授权要约，接收者须符合资格和全部条件。每一次后续提供都须保留这些义务。不得删除排除条件，不得就你无权控制的权利提供限制较少的替代许可，不得附加妨碍接收者行使本许可所授权利的条款或技术限制。
+
+**5.3** 私下交付不免除第 3、4 条和第 5.1 条的要求。仅作私人修改不要求公开。仅因分享二进制文件，本许可不要求交付源代码。不提供受约束材料而运营服务，本身不属于分享；运营该服务涉及行使获许可权利时，第 3、4 条仍适用。
+
+## 6. 独立材料与其他授权
+
+**6.1** 与受约束材料一同分发的独立作品保留各自条款。组合材料不产生对第三方权利重新许可的权限。适用义务无法同时满足时，本许可不授权该项组合或分发。许可人仅可就其控制的权利另行许可。对一名接收者的例外不默示延及他人。
+
+**6.2** 许可人可发布不同版本、提供其他条款或停止分发。上述行为均不终止此前有效授予的权限。本许可既不修改也不撤销依据先前或独立许可另行取得的权限。后续版本不自动适用。
+
+## 7. 权利保留与强制性法律
+
+**7.1** 本许可不限制无须取得获许可权利即可合法实施的使用，包括适用的例外与限制、合理使用或公平处理、强制性法定许可、公有领域材料、不受保护的事实、思想或方法，以及独立表达。任何条款均不意图就此创设权利。强制性法律优先。
+
+**7.2** 本许可不授予专利权、商标权、背书权、形象商业化权、隐私权、服务访问权或第三方权利。在法律允许范围内，许可人同意仅在行使所授权利必需的有限范围内不主张其自身的著作人身权。不得暗示存在背书或关联关系。未授予的权利均予保留。
+
+## 8. 终止与救济
+
+**8.1** 违反本许可时，你依据本许可享有的权利自动终止。须立即停止未经授权的处理与提供。在合法且可控制范围内，须撤销访问、移除未经授权的副本，并及时要求涉事处理者及接收者删除相关内容或停止相关行为。法律要求时须保留证据。知悉发生被排除的披露行为后，在合法、合理可行且有可用联系渠道的情况下，须及时通知受影响的许可人，且不得再次披露相关内容。
+
+**8.2** 违反第 3 或第 4 条的，仅可经受影响许可人明确书面同意恢复权利。其他违反行为，如在你发现后 30 日内完全补救，权利自补救完成时恢复；亦可由受影响的许可人明确恢复。恢复仅向将来生效，不授权被排除主体或用途，也不免除已经产生的请求权。适用法律规定的救济仍可主张。本许可不预设违约金。
+
+**8.3** 对你的终止不终止合规接收者独立取得的权利。第 1、2 条、第 6 至 10 条及第 3、4 条的授权范围限制，在解释或执行既有权利义务所必需的范围内继续有效。
+
+## 9. 免责声明与责任限制
+
+**9.1** 除另有约定外，在适用法律允许的最大范围内，受约束材料按现状及可提供状态提供，不附任何明示、默示或法定保证，包括权属、不侵权、准确性、适销性、特定用途适用性、安全性或无缺陷的保证。
+
+**9.2** 在适用法律允许的最大范围内，许可人不基于任何法律理论对因本许可或使用受约束材料而产生的直接、间接、附带、特殊、惩罚性或后果性损失或损害承担责任，即使已被告知其发生的可能性。依法不得排除或限制的责任不在此限。
+
+## 10. 条款解释与语言
+
+**10.1** 如某项规定不可执行，仅应在法律允许且必要的最小范围内调整；无法调整时予以分离。其余规定在法律允许范围内继续有效。第 3、4 条排除条件是授权范围的实质限制。若某项排除对特定主体或用途不可执行，在不违反强制性法律的前提下，无意因此对该主体或用途授予更广的权限。仅未执行权利不构成放弃。
+
+**10.2** 具有相同版本标识的简体中文文本和英文文本均为同一许可的正式法律文本，应结合解释。存在无法合理调和的差异时，在适用法律允许范围内以简体中文文本为准。标题仅便于查阅，不扩张授权范围。
+
+----------------------------------------
+
+# Attribution–NonCommercial–ShareAlike — NO CLAUDE AND ANTHROPIC License
+
+**Version 1.0 · English legal text**
+
+`LicenseRef-BY-NC-SA-NCA-1.0`
+
+## 1. Scope and interpretation
+
+**1.1** This License governs only material expressly designated under this exact version by a person authorized to license it. It is a single, independent license. Its title describes its conditions; it incorporates no other license, offers no alternative terms and implies no endorsement.
+
+**1.2** Each rights holder making that designation is a **Licensor** as to its own rights. **You** means the individual or entity exercising permission, including any entity on whose behalf the individual acts. Each must qualify separately. By exercising a Licensed Right in reliance on this License, You accept its conditions. If You do not accept, You receive no permission under it.
+
+**1.3** **Licensed Rights** means copyright and similar rights, including related rights and sui generis database rights, that apply to Your acts and that the Licensor may grant. No permission is needed under this License for an act independently permitted by law. Section 7 governs the limits of all provisions, including Sections 3 and 4.
+
+## 2. Definitions
+
+**2.1** **Work** means the designated material in any medium, including any protected part of it. An **Adaptation** is a translation, modification, arrangement or other transformation of the Work or an earlier Adaptation for which permission under the Licensed Rights is required. A purely technical format change does not by itself create an Adaptation. **Covered Material** means the Work, copies and Adaptations at every generation, in source, compiled, packaged or other form, to the extent of the Licensed Rights. It includes protected expression or protected database contents preserved in an extract, encoded representation, index, embedding, dataset or output. Neither computation alone nor proximity to the Work makes every result or independent component Covered Material.
+
+**2.2** **Share** means to provide material to the public by any means requiring a Licensed Right, including publication, distribution, public performance, display, communication and on-demand availability. **Supply** includes Share and any private provision of a copy, transmission, or grant of access for processing, to the extent a Licensed Right is involved.
+
+**2.3** **NonCommercial** means not primarily intended for or directed toward commercial advantage or monetary compensation. Free access, nonprofit status, internal use, education and research do not by themselves establish a NonCommercial purpose. Exchange of copyrighted material by digital file sharing without monetary compensation in connection with the exchange is NonCommercial for this definition, subject always to Sections 3 and 4.
+
+**2.4** **Anthropic Group** means Anthropic, PBC; each entity directly or indirectly controlling, controlled by or under common control with it; and each successor or transferee of all or a substantial part of its AI model or service business in respect of that business. Control means the power to direct management or policies through voting rights, agreement or otherwise. A change of name, legal form, domicile or ownership does not remove a covered successor.
+
+**2.5** **Excluded Party** means every member of the Anthropic Group and any person or entity acting for, on behalf of, at the direction of, or as a nominee or intermediary for such a member in the relevant activity. This includes employees, contractors, research partners and funded teams when so acting. Employment, investment or a general customer relationship alone does not exclude an individual acting independently in a personal capacity.
+
+**2.6** **Restricted System** means any of the following, regardless of name, distribution channel, location, price, operator or retention policy:
+
+- (a) any Claude model, variant, checkpoint, fine-tune, quantization or other version incorporating Claude weights, including rebranded versions and successors in the Claude family;
+- (b) any Claude-branded product, client, agent, service, crawler or tool, including Claude Code, even when configured with another model, provider, proxy or endpoint;
+- (c) any other AI model, inference or processing service, data collection system, agent or development tool developed, provided or operated by the Anthropic Group, including a successor to such a product; and
+- (d) a third-party platform, router, plug-in or service to the extent it invokes, forwards to, or enables processing by a system in (a)–(c) for the relevant operation. Merely offering a disabled or unused option is not enough.
+
+## 3. Conditional grant and exclusion of parties
+
+**3.1** No Excluded Party receives any rights under this License, for any purpose, including personal, academic, charitable, safety, evaluation, research and internal purposes. No other person receives permission to exercise rights as a substitute for an Excluded Party or to perform a task specifically commissioned by or directed to the particular benefit of an Excluded Party. Incidental benefit from a general public release alone is not a particular benefit.
+
+**3.2** Subject to all conditions of this License, each Licensor grants You, solely for NonCommercial purposes, a worldwide, royalty-free, nonexclusive, non-sublicensable license for the duration of the Licensed Rights to:
+
+- (a) obtain, install, run, study, reproduce and Share the Work in whole or in part;
+- (b) create, compile, reproduce, run and Share Adaptations;
+- (c) make technical changes necessary to exercise those rights in any medium; and
+- (d) extract, reproduce, reuse and Share all or a substantial part of protected database contents. If You include all or a substantial part in a database in which You have sui generis database rights, that database, but not its independent contents solely by inclusion, is an Adaptation for Section 5.
+
+**3.3** The grant is irrevocable while its conditions are met, subject to Section 8. No permission extends to an act described in Section 4. A recipient obtains permission directly under Section 5, not by sublicense. No broader right arises from public access, silence or a missing technical barrier.
+
+## 4. NO CLAUDE AND ANTHROPIC — excluded uses
+
+**4.1** You may not exercise any Licensed Right to use, run, load, process or analyze Covered Material in, with, by or through a Restricted System, or to cause, authorize or enable such processing. You may not give a Restricted System access to Covered Material, including access to a repository, working tree, build artifact, terminal output, screenshot, conversation, cache or remote workspace containing it. This exclusion covers any protected portion, not only entire files.
+
+**4.2** Excluded operations include prompting, completion, inference, code generation or review, editing, translation, debugging, testing, execution, tool calls, agent workflows, automated browsing, crawling, retrieval, indexing, embedding, summarization, classification, moderation and security review. There is no independent-user, private-session, research, read-only, no-training, opt-out, zero-retention, offline, on-device or self-hosted exception. No transfer to the Anthropic Group is required for this exclusion to apply.
+
+**4.3** You may not exercise Licensed Rights to develop, train, pretrain, fine-tune, distill, align, benchmark, evaluate, validate, improve, operate or support a Restricted System, or to perform such work for an Excluded Party. This includes preparing or supplying intermediate corpora, prompts, synthetic substitutes, feedback, labels, scores, weights, adapters or evaluation results for that purpose, even if only the results are delivered. The excluded act is the use of Covered Material for that purpose; this clause does not claim rights in every resulting fact or output.
+
+**4.4** You may not knowingly Supply Covered Material to an Excluded Party or specifically for an excluded use. You may not arrange for another person to perform indirectly what is excluded directly, including by proxy, reseller, cloud relay, model fallback, outsourcing, fragmentation, transformation, anonymization or a chain of recipients. Neither an intervening license nor a different interface cures an excluded act.
+
+**4.5** Before enabling automated processing or privately supplying material for processing, You must take reasonable steps to identify the actual processor, model, client and fallback routes. If a route to a Restricted System is enabled for that material, or concrete indications of such routing remain unresolved, disable that route or refrain from that processing. This duty is not a safe harbor for actual use under Section 4.1. No identity checks on the general public or monitoring of unrelated users are required.
+
+**4.6** Merely making a compliant public release on a generally accessible host is not, by itself, targeted Supply or authorization of an excluded use. This does not cover enabling a Restricted System to process the release, granting a separate permission on behalf of others, or knowingly arranging delivery to an Excluded Party. To the extent permitted by law, the Licensor expressly reserves text and data mining rights for all excluded parties and uses. This statement does not replace any legally required machine-readable reservation.
+
+## 5. Attribution and ShareAlike
+
+**5.1** When You Supply Covered Material to another person, retain all supplied creator and attribution designations, copyright notices, references to this License, warranty disclaimers and reasonable source links. Identify Your changes and retain prior change notices. Supply the full, unchanged text of this version in both languages, or a stable, directly accessible link to both texts, and prominently disclose the NonCommercial, ShareAlike and Section 3–4 exclusions. If a link will not be accessible to recipients, include both texts. The form of notice may reasonably reflect the medium, including a bundled notice for binaries. Remove identifying attribution on reasonable request by the Licensor to the extent reasonably practicable.
+
+**5.2** When You Share an Adaptation, You must license Your contributions to it under this exact version, including this Section 5. Every recipient of Covered Material is offered this License directly by each applicable Licensor for the rights that Licensor controls, subject to eligibility and all conditions. Every subsequent Supply must preserve these obligations. You may not remove the exclusions, offer a less restrictive alternative for rights You do not control, or impose additional terms or technological restrictions that prevent recipients from exercising the rights granted here.
+
+**5.3** Private delivery does not dispense with Sections 3, 4 or 5.1. Private modification alone does not require publication. This License does not require delivery of source code merely because a binary is shared. Operating a service without supplying Covered Material is not by itself Share; Sections 3 and 4 still apply to any exercise of Licensed Rights in operating that service.
+
+## 6. Separate materials and permissions
+
+**6.1** Independent works distributed alongside Covered Material retain their own terms. Combining material does not authorize relicensing third-party rights. If applicable obligations cannot be met together, this License does not authorize that combination or distribution. A Licensor may separately authorize uses only as to rights it controls. No exception for one recipient extends to another by implication.
+
+**6.2** The Licensor may release a different version, offer other terms or cease distribution. None of those acts terminates a prior valid grant. This License neither amends nor revokes permissions independently obtained under earlier or separate licenses. Later license versions do not automatically apply.
+
+## 7. Reserved rights and mandatory law
+
+**7.1** Nothing here restricts lawful uses that do not require the Licensed Rights, including applicable exceptions and limitations, fair use or fair dealing, mandatory statutory permissions, public-domain material, unprotected facts, ideas or methods, and independent expression. No clause purports to create rights in them. Mandatory law prevails.
+
+**7.2** No patent, trademark, endorsement, publicity, privacy, service-access or third-party rights are granted. To the extent legally possible, the Licensor agrees not to assert its own moral rights solely to the limited extent necessary to exercise the granted rights. No endorsement or affiliation may be implied. All ungranted rights are reserved.
+
+## 8. Termination and remedies
+
+**8.1** Your rights under this License terminate automatically upon breach. Stop unauthorized processing and Supply immediately. To the extent within Your control and lawful, revoke access, remove unauthorized copies and promptly request deletion or cessation by processors and recipients involved in the breach. Preserve evidence if legally required. If You become aware of an excluded disclosure, promptly notify the affected Licensor through an available contact channel when lawful and reasonably practicable, without repeating the disclosure.
+
+**8.2** For a breach of Sections 3 or 4, rights may be reinstated only by express written agreement of the affected Licensor. For other breaches, rights are reinstated upon cure if fully cured within 30 days after discovery by You, or upon express reinstatement by the affected Licensor. Reinstatement is prospective, does not authorize an excluded party or use, and does not waive accrued claims. Remedies available under applicable law remain available. No contractual penalty is fixed by this License.
+
+**8.3** Termination as to You does not terminate a compliant recipient's independent rights. Sections 1–2, 6–10 and the limits on the grant in Sections 3–4 survive to the extent necessary to interpret or enforce accrued rights and obligations.
+
+## 9. Disclaimer and limitation of liability
+
+**9.1** Unless separately agreed and to the fullest extent permitted by applicable law, Covered Material is provided as is and as available, without express, implied or statutory warranties, including title, non-infringement, accuracy, merchantability, fitness for a particular purpose, security or absence of defects.
+
+**9.2** To the fullest extent permitted by applicable law, no Licensor is liable on any legal theory for any direct, indirect, incidental, special, exemplary or consequential loss or damage arising from this License or use of Covered Material, even if advised of its possibility. This does not exclude or limit liability that cannot lawfully be excluded or limited.
+
+## 10. Construction and languages
+
+**10.1** If a provision is unenforceable, it shall be adjusted only to the minimum extent permitted and necessary, or severed if adjustment is unavailable. The remainder continues to the extent allowed by law. The exclusions in Sections 3 and 4 are essential limits of the grant. If an exclusion cannot be enforced for a particular party or use, no broader permission is intended for that party or use, subject to mandatory law. Non-enforcement alone is not waiver.
+
+**10.2** The Simplified Chinese and English texts bearing this identical version identifier are both operative legal texts of one license and shall be read together. Where a discrepancy cannot reasonably be reconciled, the Simplified Chinese text prevails to the extent permitted by applicable law. Headings aid navigation and do not expand the grant.

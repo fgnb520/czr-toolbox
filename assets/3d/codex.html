@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>资料库 · 浮光超自然工具箱</title>
+    <style>
+      :root { --bg: #0d1219; --panel: #141b24; --border: #2b3542; --muted: #8ea1b6; --gold: #f0cf94; --gold-deep: #c99a52; --gold-soft: #ffe8bd; --gold-text: #f6e7c8; --gold-rgb: 240, 207, 148; }
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      html, body { margin: 0; min-height: 100dvh; background: radial-gradient(900px 500px at 85% -10%, rgba(99,221,190,.10), transparent 60%), radial-gradient(700px 420px at -10% 5%, rgba(var(--gold-rgb), .09), transparent 55%), var(--bg); color: #edf2fa;
+        font: 14px -apple-system, "HarmonyOS Sans SC", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei", sans-serif; touch-action: manipulation; -webkit-font-smoothing: antialiased; }
+      header { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: #111821f2; backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+      header h1 { margin: 0; font-size: 17px; letter-spacing: 2px; flex: 1; }
+      header button { background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.12); color: #dbe7f4; border-radius: 10px; padding: 8px 12px; font: inherit; font-size: 12.5px; }
+      main { padding: 12px 14px 34px; max-width: 760px; margin: 0 auto; }
+      .tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+      .tabs button { flex: 1; padding: 9px 0; border-radius: 12px; border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.03); color: #9fb1c5; font: inherit; font-size: 13px; }
+      .tabs button.on { color: #1a140a; font-weight: 700; background: linear-gradient(135deg, var(--gold-soft), var(--gold) 55%, var(--gold-deep)); border-color: transparent; }
+      .sec { font-size: 11px; color: #7f92a8; letter-spacing: 2.5px; margin: 14px 2px 8px; display: flex; align-items: center; gap: 8px; }
+      .sec::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(255,255,255,.14), transparent); }
+      .role-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .role-btn { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 9px 4px 8px; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.03); color: #dbe7f4; font: inherit; font-size: 12px; }
+      .role-btn img { width: 44px; height: 44px; border-radius: 12px; object-fit: cover; border: 1px solid rgba(var(--gold-rgb), .35); background: #16212e; }
+      .role-btn.on { border-color: var(--gold); background: rgba(var(--gold-rgb), .1); color: var(--gold-text); }
+      .chips { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 6px; }
+      .chip { flex: none; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.04); color: #cfe0f1; font: inherit; font-size: 12.5px; }
+      .chip.on { border-color: var(--gold); color: #1a140a; font-weight: 700; background: linear-gradient(135deg, var(--gold-soft), var(--gold)); }
+      #viewerBox { position: relative; height: 300px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(var(--gold-rgb), .25);
+        background: radial-gradient(320px 200px at 50% 35%, rgba(var(--gold-rgb), .12), transparent 70%), linear-gradient(160deg, #16223a, #0c1622); }
+      #viewerCanvas { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+      #viewerHint { position: absolute; left: 10px; bottom: 8px; font-size: 10.5px; color: #8ea1b6; letter-spacing: 1px; pointer-events: none; }
+      #viewerLoading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #8ea1b6; pointer-events: none; }
+      .skill-card { display: flex; gap: 10px; padding: 11px 12px; border-radius: 14px; margin-bottom: 8px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); }
+      .skill-card img { width: 42px; height: 42px; border-radius: 11px; flex: none; object-fit: cover; border: 1px solid rgba(var(--gold-rgb), .3); background: #16212e; }
+      .skill-card .s-body { flex: 1; min-width: 0; }
+      .skill-card .s-body b { display: block; font-size: 13.5px; letter-spacing: .5px; color: var(--gold-text); }
+      .skill-card .s-body .s-meta { font-size: 10.5px; color: #8ea1b6; margin: 2px 0 4px; }
+      .skill-card .s-body p { margin: 0; font-size: 12px; line-height: 1.65; color: #b9c7d8; }
+      .hint { font-size: 11px; color: #6f8298; text-align: center; margin-top: 16px; letter-spacing: 1px; }
+      .toast { position: fixed; left: 50%; bottom: 40px; transform: translateX(-50%); z-index: 99; padding: 9px 15px; border-radius: 12px; font-size: 12px;
+        background: rgba(20,30,44,.95); border: 1px solid rgba(255,255,255,.16); color: #f2f7ff; display: none; }
+      .toast.show { display: block; }
+      /* 确认查看弹窗 */
+      .modal { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; background: rgba(4,8,14,.66); backdrop-filter: blur(4px); padding: 22px; }
+      .modal[hidden] { display: none; }
+      .mcard { width: min(320px, 90vw); border-radius: 18px; padding: 22px 18px 16px; text-align: center;
+        background: linear-gradient(180deg, #162231, #0d151f); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 18px 50px rgba(0,0,0,.55);
+        animation: pin .3s cubic-bezier(.2,.8,.25,1) both; }
+      @keyframes pin { from { opacity: 0; transform: translateY(12px) scale(.96); } to { opacity: 1; transform: none; } }
+      .mcard img { width: 64px; height: 64px; border-radius: 18px; object-fit: cover; border: 1px solid rgba(var(--gold-rgb), .45); background: #16212e; }
+      .mcard .mname { font-size: 18px; font-weight: 800; letter-spacing: 1px; color: var(--gold-text); margin: 8px 0 4px; }
+      .mcard .mdesc { font-size: 12px; color: #8ea1b6; line-height: 1.6; }
+      .mbtns { display: flex; gap: 8px; margin-top: 16px; }
+      .mbtn { flex: 1; padding: 11px 0; border-radius: 11px; font: inherit; font-size: 13px; font-weight: 700; color: #1a140a; border: 0;
+        background: linear-gradient(135deg, var(--gold-soft), var(--gold) 55%, var(--gold-deep)); }
+      .mbtn.ghost { background: rgba(255,255,255,.06); color: #cfe0f1; border: 1px solid rgba(255,255,255,.14); font-weight: 400; }
+          #viewerBox.full { position: fixed; inset: 0; z-index: 200; width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
+      #viewerBox.full #viewerHint { display: none; }
+      #viewerExit { position: absolute; right: 12px; top: 12px; z-index: 3; display: none; padding: 8px 12px; border-radius: 11px; border: 1px solid rgba(255,255,255,.2); background: rgba(8,14,22,.6); color: #e8f1fb; font: inherit; font-size: 12px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+      #viewerBox.full #viewerExit { display: block; }
+</style>
+    <link rel="stylesheet" href="ui/native.css" />
+  </head>
+  <body>
+    <header>
+      <button id="back" title="返回">‹ 工具箱</button>
+      <h1 id="h1">资料库</h1>
+    </header>
+    <main id="app"></main>
+    <div id="toast" class="toast"></div>
+    <div id="cfWrap" class="modal" hidden>
+      <div class="mcard">
+        <img id="cfIcon" src="" alt="" />
+        <div class="mname" id="cfName"></div>
+        <div class="mdesc">查看该角色的 3D 模型（可旋转）与技能背景介绍</div>
+        <div class="mbtns">
+          <button class="mbtn ghost" id="cfCancel" type="button">取消</button>
+          <button class="mbtn" id="cfOk" type="button">确认查看</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="three.min.js"></script>
+    <script src="data/wardrobe.js"></script>
+    <script src="data/icons.js"></script>
+    <script src="data/skills.js"></script>
+    <script src="js/util.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/codex.js"></script>
+  </body>
+</html>

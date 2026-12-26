@@ -1,0 +1,3 @@
+﻿部件编号,类别,名称,索引中对应文件（相对data目录）
+450000,物品,射出子弹（不可拾取）,cloth/item/u_item_shotgun_2_bullet_2.ab_u_b4a95fe48e6464d8185ffb30375f3e61
+900001,物品,龙珠,scene/inside/items/dg_luminous_md.ab_u_7fb17dab2bdc0d7bf5574bd134f70e1f

@@ -1,0 +1,13 @@
+{
+  "fov_tp": 62,
+  "fov_fp": 70,
+  "dist": 2.6,
+  "pivot_h": 1.55,
+  "shoulder_r": 0.35,
+  "transition_ms": 250,
+  "head_bone": 4,
+  "move_thresholds": { "walk": 0.6, "run": 2.4 },
+  "anim_fade_ms": 120,
+  "source": "web/src/scene3d/render.ts L416-421 抄的常量；fp/tp FOV 按代码真值（CAM_FP_FOV=70, CAM_TP_FOV=62），docs 表 3 的 fov_tp/fov_fp 写反了",
+  "note": "move_thresholds 在 web 里没有成对的 walk/run 常量，按表 3 默认 0.6/2.4；web animation.ts 实际用的是 moving speed>0.35、pace Run 阈值 4.6、runWeight smoothRange(3.9,5.3)。anim_fade_ms 在 scene3d 源码里未找到显式常量，按表 3 取 120"
+}

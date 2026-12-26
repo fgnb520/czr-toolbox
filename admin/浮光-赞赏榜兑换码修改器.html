@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>浮光 · 赞赏榜 / 兑换码修改器（管理员）</title>
+<style>
+  :root { --gold:#e0b46c; --gold-soft:#f7d9a2; --gold-deep:#a97c36; --bg:#0b121b; --card:rgba(255,255,255,.045); --line:rgba(255,255,255,.1); --txt:#e6edf3; --dim:#8ea1b6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(900px 500px at 50% -10%, #16283c, #0b121b 60%); color: var(--txt); font: 14px/1.55 -apple-system, "HarmonyOS Sans SC", "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif; padding: 14px 12px 40px; }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 18px; margin: 4px 0 2px; letter-spacing: 1px; color: var(--gold-soft); }
+  .sub { font-size: 12px; color: var(--dim); margin-bottom: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin: 10px 0; }
+  .card h2 { font-size: 13px; margin: 0 0 8px; color: var(--gold-soft); letter-spacing: 1px; }
+  label { display: block; font-size: 11px; color: var(--dim); margin: 6px 0 3px; }
+  input, select, textarea { width: 100%; background: rgba(0,0,0,.28); color: var(--txt); border: 1px solid rgba(255,255,255,.16); border-radius: 9px; padding: 7px 9px; font: inherit; font-size: 13px; }
+  textarea { min-height: 90px; resize: vertical; }
+  .row { display: flex; gap: 6px; align-items: center; margin: 5px 0; flex-wrap: wrap; }
+  .row > * { min-width: 0; }
+  .row .grow { flex: 1; }
+  .row .w-id { flex: 1.4; min-width: 90px; }
+  .row .w-amt { width: 78px; }
+  .row .w-type { width: 94px; }
+  .row .w-code { flex: 1.2; min-width: 110px; }
+  .btn { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); color: var(--txt); border-radius: 9px; padding: 7px 12px; font: inherit; font-size: 12.5px; }
+  .btn.gold { background: linear-gradient(135deg, var(--gold-soft), var(--gold) 55%, var(--gold-deep)); color: #1a140a; font-weight: 700; border: 0; }
+  .btn.red { background: rgba(248,81,73,.16); border-color: rgba(248,81,73,.45); color: #ffb0a8; }
+  .btn.sm { padding: 5px 8px; font-size: 11.5px; }
+  .btns { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .tip { font-size: 11px; color: var(--dim); line-height: 1.5; }
+  .ok { color: #6ee7a8; } .err { color: #ff9c90; }
+  .tag { font-size: 10px; padding: 1px 6px; border: 1px solid currentColor; border-radius: 6px; color: var(--gold); }
+  #out { width: 100%; min-height: 130px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11.5px; }
+  .hd { display: flex; align-items: center; gap: 8px; }
+  .hd img { width: 40px; height: 40px; border-radius: 11px; border: 1px solid rgba(224,180,108,.4); }
+  .foot { text-align: center; font-size: 11px; color: #5f7186; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hd"><div style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;border:1px solid rgba(224,180,108,.4);font-size:22px">👑</div>
+    <div><h1>赞赏榜 / 兑换码修改器</h1><div class="sub">浮光超自然工具箱 · 管理员专用 · 改完复制/下载 sponsors.json</div></div></div>
+
+  <div class="card">
+    <h2>① 赞赏榜</h2>
+    <div id="listRows"></div>
+    <div class="btns"><button class="btn sm" id="addRow">＋ 添加赞助人</button></div>
+    <label>标题 / 徽章 / 一句感谢</label>
+    <div class="row"><input class="grow" id="fTitle" placeholder="感谢每一份支持" /><input style="width:110px" id="fBadge" placeholder="赞赏榜" /></div>
+    <input id="fNote" placeholder="感谢各位赞助人的支持与鼓励！" style="margin-top:6px" />
+    <label>澄清 / 自愿声明（会显示在榜单下面）</label>
+    <textarea id="fDisc"></textarea>
+    <label>铲铲币汇率（1r = 多少铲铲币，虚拟充值用）</label>
+    <div class="row"><input type="number" class="w-amt" id="fRate" value="1000000" step="1000" /><span class="tip grow">例：1r = 10,000 铲铲币</span></div>
+  </div>
+
+  <div class="card">
+    <h2>② 兑换码（密码）<span class="tag" style="margin-left:6px">随便改，改完上传即生效</span></h2>
+    <div class="tip" style="margin-bottom:6px">类型：💰 铲铲币（金额=元，按汇率换算）/ 🎁 道具（酒馆商城道具）/ 📦 自选礼包（让玩家自己选一样）</div>
+    <div id="codeRows"></div>
+    <div class="btns"><button class="btn sm" id="addCode">＋ 添加兑换码</button></div>
+  </div>
+
+  <div class="card">
+    <h2>③ 导出 / 导入</h2>
+    <textarea id="out" spellcheck="false"></textarea>
+    <div class="btns">
+      <button class="btn gold" id="genBtn">生成 JSON</button>
+      <button class="btn" id="copyBtn">复制 JSON</button>
+      <button class="btn" id="dlBtn">下载 sponsors.json</button>
+      <button class="btn" id="importBtn">把上面文本框内容导入编辑</button>
+    </div>
+    <div class="tip" id="outTip" style="margin-top:6px"></div>
+  </div>
+
+  <div class="card">
+    <h2>④ 直接上传到 GitHub（可选）</h2>
+    <div class="tip">填一个能改 fgnb520/czr-toolbox 的 GitHub Token（只保存在本机浏览器，不会发给别人），点上传会覆盖仓库 main 的 sponsors.json。</div>
+    <label>GitHub Token</label>
+    <input id="ghToken" type="password" placeholder="github_pat_..." autocomplete="off" />
+    <label>文件路径</label>
+    <input id="ghPath" value="sponsors.json" />
+    <div class="btns"><button class="btn gold" id="ghUp">上传到 GitHub main</button><span class="tip" id="ghTip"></span></div>
+  </div>
+
+  <div class="foot">浮光超自然工具箱 · 抖音浮光制作 · 修改器</div>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var D = {
+    id: new Date().toISOString().slice(0, 10), badge: "赞赏榜", title: "感谢每一份支持",
+    note: "感谢各位赞助人的支持与鼓励！",
+    disclaimer: "本榜为「浮光超自然工具箱」的赞赏名单：所有赞助均为自愿、无偿的鼓励与支持，非购买、非付费服务，不提供任何游戏内特权或作弊功能；未成年人请在监护人同意后再进行支持。感谢每一份心意 💛",
+    coinPerYuan: 1000000,
+    list: [{ id: "怨策", amount: 5.2 }, { id: "矜宋", amount: 1.52 }],
+    codes: []
+  };
+  var state = JSON.parse(JSON.stringify(D));
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function rnd(n) { var s = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", o = ""; for (var i = 0; i < n; i++) o += s[Math.floor(Math.random() * s.length)]; return o; }
+
+  // ---- 渲染 ----
+  function drawList() {
+    $("listRows").innerHTML = state.list.map(function (x, i) {
+      return '<div class="row" data-li="' + i + '"><input class="w-id" data-lid="' + i + '" value="' + esc(x.id) + '" placeholder="🆔 昵称" /><input class="w-amt" data-lamt="' + i + '" type="number" step="0.01" value="' + esc(x.amount) + '" placeholder="金额r" /><button class="btn sm red" data-ldel="' + i + '">删</button></div>';
+    }).join("") || '<div class="tip">还没有赞助人，点下面添加～</div>';
+    $("listRows").querySelectorAll("[data-lid]").forEach(function (el) { el.oninput = function () { state.list[+el.getAttribute("data-lid")].id = el.value; }; });
+    $("listRows").querySelectorAll("[data-lamt]").forEach(function (el) { el.oninput = function () { state.list[+el.getAttribute("data-lamt")].amount = parseFloat(el.value) || 0; }; });
+    $("listRows").querySelectorAll("[data-ldel]").forEach(function (el) { el.onclick = function () { state.list.splice(+el.getAttribute("data-ldel"), 1); drawList(); }; });
+  }
+  function codeVal(c) {
+    if (c.type === "coin") return (c.amount != null ? c.amount : 0) + " 元";
+    if (c.type === "item") return c.item || "";
+    return (c.items || []).join(",");
+  }
+  function drawCodes() {
+    $("codeRows").innerHTML = state.codes.map(function (c, i) {
+      return '<div class="row" data-ci="' + i + '">' +
+        '<input class="w-code" data-ccode="' + i + '" value="' + esc(c.code || "") + '" placeholder="兑换码/密码" />' +
+        '<button class="btn sm" data-crnd="' + i + '">随机</button>' +
+        '<select class="w-type" data-ctype="' + i + '"><option value="coin"' + (c.type === "coin" ? " selected" : "") + '>💰 铲铲币</option><option value="item"' + (c.type === "item" ? " selected" : "") + '>🎁 道具</option><option value="pack"' + (c.type === "pack" ? " selected" : "") + '>📦 自选礼包</option></select>' +
+        '<input class="grow" data-cval="' + i + '" value="' + esc(codeVal(c)) + '" placeholder="金额(元) / 道具名(如 桃木剑) / 桃木剑,琵琶" />' +
+        '<input style="width:96px" data-clabel="' + i + '" value="' + esc(c.label || "") + '" placeholder="说明文案" />' +
+        '<button class="btn sm red" data-cdel="' + i + '">删</button></div>';
+    }).join("") || '<div class="tip">还没有兑换码，点下面添加～</div>';
+    $("codeRows").querySelectorAll("[data-ccode]").forEach(function (el) { el.oninput = function () { state.codes[+el.getAttribute("data-ccode")].code = el.value.trim(); }; });
+    $("codeRows").querySelectorAll("[data-crnd]").forEach(function (el) { el.onclick = function () { var i = +el.getAttribute("data-crnd"); state.codes[i].code = "FG-" + rnd(4) + "-" + rnd(4); drawCodes(); }; });
+    $("codeRows").querySelectorAll("[data-ctype]").forEach(function (el) { el.onchange = function () { var i = +el.getAttribute("data-ctype"); var c = state.codes[i]; c.type = el.value; if (c.type === "coin") { c.amount = 5; delete c.item; delete c.items; } else if (c.type === "item") { c.item = c.item || "桃木剑"; delete c.amount; delete c.items; } else { c.items = c.items || ["桃木剑", "琵琶"]; delete c.amount; delete c.item; } drawCodes(); }; });
+    $("codeRows").querySelectorAll("[data-cval]").forEach(function (el) { el.oninput = function () { var i = +el.getAttribute("data-cval"); var c = state.codes[i]; var v = el.value.trim(); if (c.type === "coin") c.amount = parseFloat(v) || 0; else if (c.type === "item") c.item = v; else c.items = v.split(/[,，\s]+/).filter(Boolean); }; });
+    $("codeRows").querySelectorAll("[data-clabel]").forEach(function (el) { el.oninput = function () { state.codes[+el.getAttribute("data-clabel")].label = el.value; }; });
+    $("codeRows").querySelectorAll("[data-cdel]").forEach(function (el) { el.onclick = function () { state.codes.splice(+el.getAttribute("data-cdel"), 1); drawCodes(); }; });
+  }
+  function fillFields() {
+    $("fTitle").value = state.title || ""; $("fBadge").value = state.badge || ""; $("fNote").value = state.note || "";
+    $("fDisc").value = state.disclaimer || ""; $("fRate").value = state.coinPerYuan || 10000;
+  }
+  function readFields() {
+    state.title = $("fTitle").value.trim(); state.badge = $("fBadge").value.trim(); state.note = $("fNote").value.trim();
+    state.disclaimer = $("fDisc").value.trim(); state.coinPerYuan = Number($("fRate").value) || 10000;
+  }
+  function build() {
+    readFields();
+    return {
+      id: state.id || new Date().toISOString().slice(0, 10), badge: state.badge, title: state.title, note: state.note, disclaimer: state.disclaimer,
+      coinPerYuan: state.coinPerYuan,
+      list: state.list.filter(function (x) { return x.id && x.id.trim(); }),
+      codes: state.codes.filter(function (c) { return c.code && c.code.trim(); })
+    };
+  }
+  function gen() { var o = build(); $("out").value = JSON.stringify(o, null, 2); $("outTip").textContent = "已生成：赞赏人 " + o.list.length + " 位 · 兑换码 " + o.codes.length + " 个"; return o; }
+  function toast(msg, ok) { $("outTip").innerHTML = '<span class="' + (ok === false ? "err" : "ok") + '">' + esc(msg) + '</span>'; }
+
+  // ---- 按钮 ----
+  $("addRow").onclick = function () { state.list.push({ id: "", amount: 1 }); drawList(); };
+  $("addCode").onclick = function () { state.codes.push({ code: "FG-" + rnd(4) + "-" + rnd(4), type: "coin", amount: 5, label: "5r 赞赏回礼" }); drawCodes(); };
+  $("genBtn").onclick = function () { gen(); };
+  $("copyBtn").onclick = function () {
+    gen();
+    var t = $("out").value;
+    var fallback = function () { $("out").select(); var ok = false; try { ok = document.execCommand("copy"); } catch (e) {} toast(ok ? "已复制到剪贴板" : "复制失败，请手动长按复制", ok); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { toast("已复制到剪贴板"); }, fallback); else fallback();
+  };
+  $("dlBtn").onclick = function () {
+    gen();
+    var blob = new Blob([$("out").value], { type: "application/json" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "sponsors.json"; a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  };
+  $("importBtn").onclick = function () {
+    try {
+      var j = JSON.parse($("out").value);
+      state = Object.assign({}, D, j);
+      if (!Array.isArray(state.list)) state.list = [];
+      if (!Array.isArray(state.codes)) state.codes = [];
+      fillFields(); drawList(); drawCodes(); toast("已导入文本框里的 JSON", true);
+    } catch (e) { toast("文本框里的不是合法 JSON：" + e.message, false); }
+  };
+
+  // ---- GitHub 上传（可选） ----
+  $("ghUp").onclick = function () {
+    var tk = $("ghToken").value.trim(); var path = ($("ghPath").value || "sponsors.json").replace(/^\/+/, "");
+    if (!tk) { $("ghTip").textContent = "先填 Token"; return; }
+    var o = gen();
+    var body = JSON.stringify(JSON.parse($("out").value));
+    var api = "https://api.github.com/repos/fgnb520/czr-toolbox/contents/" + encodeURIComponent(path).replace(/%2F/g, "/");
+    $("ghTip").textContent = "上传中…";
+    fetch(api + "?ref=main", { headers: { Authorization: "Bearer " + tk, Accept: "application/vnd.github+json" } })
+      .then(function (r) { return r.ok ? r.json() : (r.status === 404 ? null : Promise.reject(new Error("HTTP " + r.status))); })
+      .then(function (cur) {
+        var payload = { message: "admin: update " + path + " (赞赏榜/兑换码)", content: btoa(unescape(encodeURIComponent($("out").value))), branch: "main" };
+        if (cur && cur.sha) payload.sha = cur.sha;
+        return fetch(api, { method: "PUT", headers: { Authorization: "Bearer " + tk, Accept: "application/vnd.github+json", "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+      })
+      .then(function (r) { if (!r.ok) return r.text().then(function (t) { throw new Error("HTTP " + r.status + " " + t.slice(0, 120)); }); $("ghTip").textContent = "✅ 已上传到 GitHub main"; })
+      .catch(function (e) { $("ghTip").textContent = "❌ 上传失败：" + e.message; });
+  };
+
+  fillFields(); drawList(); drawCodes(); gen();
+})();
+</script>
+</body>
+</html>
